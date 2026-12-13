@@ -4,6 +4,8 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 **175 brands · 34 countries · 206 spool sizes · updated December 13, 2026**
 
+**Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
+
 **Download:** [Manufacturers (PDF)](pdf/filament-manufacturers.pdf) · [Spool sizes (PDF)](pdf/filament-spool-sizes.pdf) · [Spreadsheet files](data)
 
 **Missing or wrong?** [Suggest a change](../../issues/new?template=suggestion.yml). You need a free GitHub account. Nothing changes until it is approved.
@@ -43,30 +45,45 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 | Netherlands | 9 | 2PrintBeta, 3D4Makers, colorFabb, FormFutura, Forward AM, Innofil3D, REAL, TM3D, UltiMaker | Forward AM&#58; BASF filed insolvency Nov 2024; acquired by Stratasys May 2025. |
 | Poland | 9 | Devil Design, Fiberlogy, Nebula, Noctuo, Plast-Spaw, Rosa3D, Spectrum, Tarfuse, The Filament | Top EU mfr hub. Fillamentum is Czech; Polymaker is Chinese — both corrected out. |
 | Australia | 7 | 3D Meta, Aurarum, Bilby3D, DrEmc, Kiwi 3D, MakerHero, OzFDM | OzFDM best-documented AU brand. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
 | India | 7 | Accreate, Almighty Fila, Dream Polymers, FibReel/Rever, Numakers, Solidspace, WOL3D | No Indian brand publishes official spool mm specs. |
 | Italy | 7 | Alpaplastic, EUMAKERS, Feel-Color, Fiberforce, FiloAlfa, TreeD, WASP | EUMAKERS solar-powered, upcyclable spool. FiloAlfa&#58; BioFlex medical. |
 | Turkey | 7 | CCF, Elas, Filamix, Istanbul Filament, Makerment, Microzey, Porima | Porima is Turkey’s largest brand. |
 | Ukraine | 7 | 3Dplast, BOZE, DASplast, Monofilament, Plexiwire, Pochatok, U3DF | War-driven surge. Druk Army&#58; 11,000 printers, 277 tons/yr. |
 | Russia | 6 | Bestfilament, FDPlast, Filamentarno!, Hi-Tech Plast, Kremen, REC | Bestfilament&#58; widest 1kg hub bore. Market isolated since 2022. |
 | Czech Republic | 5 | Aurapol, Filament PM, Fillamentum, Prusament, Re-Pet3D | Fillamentum NOT Polish; Aurapol NOT Slovak; Re-Pet3D NOT Dutch. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
 | South Africa | 5 | 3D Fusion, Emrin, Filament Factory, FilX, SA Filament | &#35;1 Africa. Emrin&#58; spooless option. |
 | UK | 5 | 3D FilaPrint, 3D Printz, 3DQF, 3DTomorrow, Filamentive | 3DQF&#58; widest documented UK spool. |
 | Switzerland | 4 | CREAMELT, Inkolor, purefil, SWISSFIL | SWISSFIL&#58; cardboard w/ water-soluble glue. |
 | Austria | 3 | 3DJake, Extrudr, Nobufil | Nobufil&#58; 100% recycled industrial waste. |
 | Canada | 3 | Canadian Filaments, Matter3D, Spool3D | All standard &#126;200mm OD. |
 | Iran | 3 | Filamax, Magic Filament, Sizan | Sanctions-driven self-sufficiency since &#126;2015. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
 | Sweden | 3 | add&#58;north, PrimaSelect, Swedament | add&#58;north 200mm OD, 41-67mm W. |
 | Argentina | 2 | PrintaLot, Trimaker | PrintaLot&#58; S. America’s largest brand. |
 | Belgium | 2 | Goedis, ICE Filaments | ICE Filaments is Belgian. |
 | Brazil | 2 | Braskem, Cliever | Braskem acquired Taulman3D 2023. |
 | France | 2 | Ariane Plast, Francofil | KIMYA (Armor Group) DEFUNCT Nov 2024. |
 | Hungary | 2 | FilamentOn, Philament | Philament&#58; engineering PLA to 140°C. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
 | Japan | 2 | Otsuka Chemical Poticon, Verbatim | Otsuka&#58; active JP mfr; PEEK/PEI-class heat resistance on RT4. |
 | Slovenia | 2 | 3DTrcek, AzureFilm | AzureFilm&#58; AMS-compatible. |
 | Spain | 2 | Eolas Prints, Recreus | Recreus&#58; invented flexible FDM (FilaFlex 2012). |
 | Chile | 1 | Copper 3D | Antimicrobial copper-infused. |
 | Croatia | 1 | Crofil 3D | First HR filament brand. |
 | Korea | 1 | PLASIL | PLASIL 3kg&#58; 300/32/160mm. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
 | Mexico | 1 | MexFilament | Small domestic market. |
 | Nigeria | 1 | PlaSpool | Africa’s first Nigerian-made brand. |
 | Portugal | 1 | RatRig | 100% recycled EU plastics. |
@@ -75,6 +92,10 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 ## Spool sizes
 
 OD is the outside diameter. ID is the hub hole. Notes for each spool are in the PDF and the spreadsheet file.
+
+[0-9](#spools-0-9) · [A](#spools-a) · [B](#spools-b) · [C](#spools-c) · [D](#spools-d) · [E](#spools-e) · [F](#spools-f) · [G](#spools-g) · [H](#spools-h) · [I](#spools-i) · [J](#spools-j) · [K](#spools-k) · [L](#spools-l) · [M](#spools-m) · [N](#spools-n) · [O](#spools-o) · [P](#spools-p) · [Q](#spools-q) · [R](#spools-r) · [S](#spools-s) · [T](#spools-t) · [U](#spools-u) · [V](#spools-v) · [X](#spools-x) · [Z](#spools-z)
+
+### Spools 0-9
 
 | Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
 |---|---|---|---|---|---|---|---|---|
@@ -91,6 +112,11 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | 3Dom / 3D Fuel | All materials | 1 kg | 203 | 50 | 73 | — | Plastic | ID |
 | 3DQF | PLA / PETG 1 kg | 1 kg | &#126;200 | 70 | &#126;65 | — | Cardboard Mk19 | MF/EST |
 | 3DTomorrow | PLA / CF-PLA 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Cardboard | EST |
+
+### Spools A
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | add&#58;north | 500 g | 500 g | 200 | &#126;53 | 41 | — | Plastic | 3J |
 | add&#58;north | 750 g | 750 g | 200 | &#126;53 | 53 | — | Plastic | 3J |
 | add&#58;north | 1 kg | 1 kg | 200 | &#126;53 | 67 | — | Plastic | 3J |
@@ -104,11 +130,21 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Azure Film | 500 g | 500 g | 198 | 55 | 50 | — | Plastic | 3J |
 | Azure Film | 650–750 g | 650–750 g | 200 | 55 | 63.4 | — | Plastic | 3J |
 | Azure Film | 1 kg | 1 kg | 200 | 55 | 63.4 | — | Plastic | 3J |
+
+### Spools B
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Bambu Lab | Standard 1 kg | 1 kg | 200 | 55 | 67 | &#126;140 | Plastic | MF |
 | Bavaria Filaments | Standard | 1 kg | 200 | 53 | &#126;67 | — | Plastic | CM |
 | BIQU | 1 kg | 1 kg | 200 | &#126;53 | 67 | — | Plastic | 3J |
 | Bolson Materials | ABS / ASA 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
 | bq | PLA | 1 kg | 176 | 44 | 76 | 218 | Plastic | OS |
+
+### Spools C
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | CC3D | PETG | 1 kg | 198 | 54 | 62 | 162 | Plastic | OS |
 | CCTREE | PLA / Wood / TPU | 1 kg | 195 | 55 | &#126;60 | — | Plastic | AM |
 | colorFabb | 750g–1.5kg plastic | 750 g–1.5 kg | 200 | 52–53 | 55–68 | &#126;236 | Plastic | ID/3J |
@@ -118,10 +154,20 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Creality | PLA 1 kg | 1 kg | 198 | 56 | 65 | 135 | Cardboard | OS/3J |
 | Creality | 200 g mini | 200 g | 141 | 55 | 38 | — | Plastic | CM |
 | CREAMELT | TPU-R / COC 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
+
+### Spools D
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | DasFilament | PLA | 800 g | 200 | 52 | 53 | 211 | Plastic | OS |
 | Dremel DigiLab | PLA/ECO-ABS/PETG 750g | 750 g | 181 | — | 55 | — | Plastic | MF |
 | Dremel DigiLab | Nylon 500g | 500 g | 180 | — | 55 | — | Plastic | MF |
 | DrPrintsAlot | PLA+ / PETG 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
+
+### Spools E
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Elegoo | PLA | 1 kg | 200 | 53 | 64 | 160 | Plastic | OS/3J |
 | Ensina | Silk PLA | 1 kg | 195 | 55 | 60 | 156 | Plastic | OS |
 | Eryone | PLA cardboard | 250 g | 149 | &#126;52 | 38 | — | Cardboard | CM |
@@ -135,6 +181,11 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Extrudr | 750–800 g | 750–800 g | 200 | 53 | 55 | — | Plastic | 3J/CM |
 | Extrudr | 1 kg – 1.1 kg | 1–1.1 kg | 200 | 53 | 68 | — | Plastic | 3J/CM |
 | Extrudr | large, up to 9 kg | up to 9 kg | varies | &#126;52 | varies | — | Plastic | MF |
+
+### Spools F
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Feel-Color | PLA 1 kg (IT) | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
 | Fiberforce | 500 g | 500 g | 200 | &#126;52 | 55 | — | Plastic | 3J |
 | Fiberlogy | ASA (new spool) | 750 g | 200 | 54 | 58 | 292 | Plastic | OS/3J |
@@ -166,14 +217,29 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Fremover | PLA+ / PLA / PETG 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
 | Funflag | Standard | 1 kg | 197 | 55 | 66 | — | Plastic | ID |
 | FusRock | All materials | 1 kg | 200 | 50 | 64 | 228 | PC (120°C) | MF |
+
+### Spools G
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | GEEETECH | 1 kg | 1 kg | 198 | &#126;53 | 60 | — | Plastic | 3J |
 | Gizmo Dorks | 200 g sample | 200 g | 130 | 38 | 51 | — | Plastic | MF |
 | Gizmo Dorks | 1 kg | 1 kg | 195 | 55 | 63 | — | Plastic | MF |
 | Gizmo Dorks | 5 kg large | 5 kg | 298 | 32 | 156 | — | Plastic HIPS | MF |
 | Goedis | Standard | 1 kg | 200 | 53 | 67 | — | Plastic | ID |
+
+### Spools H
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Hatchbox | ABS 1 kg | 1 kg | 200 | 32 | 62 | 226 | Plastic | TH/MH |
 | Hatchbox | ABS 1 lb | 1 lb | 163 | 32 | 61 | 157 | Plastic | TH/MH |
 | Honeycomb Drone | 1 kg | 1 kg | 220 | 52 | 53 | 183 | Plastic | TH |
+
+### Spools I
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | ICE Filaments | PLA 750 g | 750 g | 198 | 53 | 56 | 206 | Plastic | OS |
 | iDig3Dprinting | All materials | 1 kg | 200 | 53 | 70 | — | Plastic | ID |
 | Inkolor | PLA / PETG / ASA 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
@@ -181,14 +247,34 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Inslogic | 200 g mini | 200 g | 135 | 63 | 40 | — | Cardboard | CM |
 | Invent-a-Part | PLA | 1 kg | 198 | 57 | 74 | 227 | Plastic | TH |
 | iSANMATE | PLA Wood | 1 kg | 198 | 58 | 63 | 185 | Plastic | OS |
+
+### Spools J
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Jayo | PLA cardboard | 1.1 kg | 195 | 54 | 57 | 125 | Cardboard | OS |
 | Jessie (Printed Solid) | PLA / PETG 1 kg | 1 kg | &#126;200 | — | &#126;65 | — | Plastic | MF/EST |
 | JustPLA | Chroma Line PLA | 1 kg | 180 | 57 | 93 | 197 | Plastic | TH |
+
+### Spools K
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Kingroon | PLA (large hub) | 1 kg | 200 | 75 | 85 | 135 | Plastic | OS |
 | Kingroon | PLA 1000g (std hub) | 1 kg | 200 | 54 | 65 | 154 | Plastic | OS |
+
+### Spools L
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | LDO | PLA | 1 kg | 196 | 54 | 65 | 160 | Plastic | MF |
 | LDO | ABS | 1 kg | 195 | 55 | 60 | 158.5 | Plastic | MF |
 | Lyten | PA1205 (graphene PA12) | 1 kg | — | — | — | — | Plastic | MF |
+
+### Spools M
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | MadeSolid | PET+ | 1 kg | 203 | 53 | 71 | 345 | Plastic | TH |
 | Magic Filament | PLA / ABS 1 kg (IR) | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
 | Makerbot | Standard | 0.9 kg | 203 | 50.8 | 76.2 | — | Plastic | ID |
@@ -223,15 +309,30 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Mika3D | Silk PLA | 1 kg | 196 | 53 | 62 | 149 | Plastic | OS |
 | MIKA3D / BUD3D | 250g (shared mold) | 250 g | 150 | 53 | 35 | — | Plastic | CM |
 | MonoPrice | PLA | 1 kg | 194 | 39 | 78 | 221 | Plastic | TH |
+
+### Spools N
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Nexeo | 500 g | 500 g | 200 | &#126;52 | 55 | — | Plastic | 3J |
 | NinjaFlex / NinjaTek | 500 g | 500 g | 200 | 52 | 54 | 329 | Plastic | TH/ID |
 | NinjaFlex / NinjaTek | 1 kg | 1 kg | 202 | 52 | 75 | — | Plastic | CM |
 | Nobufil | 850 g – 1 kg | 850 g–1 kg | 200 | &#126;53 | 68 | — | Plastic | 3J |
+
+### Spools O
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Otsuka Chem. (Poticon) | NTL34M/NTL34MB/NTL36 | 1 kg | — | — | — | — | Plastic | MF |
 | Otsuka Chem. (Poticon) | RT4 (high heat) | 1 kg | — | — | — | — | Plastic | MF |
 | Overture | Matte PLA | 1 kg | 200 | 56 | 67 | 162 | Plastic | OS |
 | Overture | PLA standard | 1 kg | 200 | 55 | 65 | 171 | Plastic | OS |
 | OVV3D | Silk PLA cardboard | 1 kg | 200 | 75 | &#126;65 | 130 | Cardboard | OS/PR |
+
+### Spools P
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Pivot AM | Ultem / PC 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
 | Polymaker | 500 g plastic | 500 g | 200 | &#126;55 | 65 | — | Plastic | 3J |
 | Polymaker | 750 g plastic | 750 g | 200 | &#126;55 | 50 | — | Plastic | 3J |
@@ -249,12 +350,27 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Push Plastic | 1 kg metric (AMS-OK) | 1 kg | 200 | &#126;52 | &#126;68 | — | Plastic | MF |
 | Push Plastic | 1 kg imperial | 1 kg | 203.2 | 50.8 | 76.2 | — | Plastic | MF |
 | Push Plastic | MasterSpool refill | varies | 203.2 | 50.8 | 50.8 | — | Plastic | MF |
+
+### Spools Q
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | QIDI | QIDI BOX range | 1 kg | 195–202 | &#126;52–55 | 50–72 | — | Plastic only | MF |
+
+### Spools R
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | R3D | 800 g – 1 kg | 800 g–1 kg | 200 | &#126;53 | 64.8 | — | Plastic | 3J |
 | Re-Pet3D | 750 g | 750 g | 201 | &#126;52 | 55 | — | Plastic | 3J |
 | Recyclingfabrik | rPLA / rPETG 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | &#126;150 | rPLA spool | EST |
 | Reprapper / Octave | ABS (old) | 1 kg | 161 | 32 | 90 | 157–168 | Plastic | TH |
 | Robox SmartReel | Proprietary | 600 g | 172 | 25 | 80 | — | Plastic | ID |
+
+### Spools S
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Sainsmart | TPU (black) | 800 g | 199 | 57 | 65 | 173 | Plastic | TH |
 | Sainsmart | TPU (white wide) | 800 g | 162 | 32 | 84 | 153 | Plastic | TH |
 | Spectrum Filaments | 250 g cardboard | 250 g | 140 | 52 | 44 | 80 | Cardboard | MF |
@@ -269,6 +385,11 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | SUNLU | PLA blue/grey | 1 kg | 195 | 63 | 55 | 163 | Plastic | OS/3J |
 | SUNLU | PLA standard | 1 kg | 195 | 75 | 60 | 124 | Plastic | OS |
 | SUNLU | PLA+ Refillable | 1 kg | 195 | 58 | 50 | 163 | Plastic | OS |
+
+### Spools T
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Taulman | Nylon/TGlase 1 lb | 1 lb | 127 | 19 | 70 | 90 | Plastic | TH |
 | The Filament | 1 kg | 1 kg | 200 | &#126;53 | 68 | — | Plastic | 3J |
 | Tinmorry | Plastic spool | 1 kg | &#126;200 | 54 | &#126;67 | — | Plastic | CM |
@@ -277,12 +398,32 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Toksen3D | 250g mini spool | 250 g | — | — | — | — | Plastic | MF |
 | Toksen3D | 3 kg bulk | 3 kg | — | — | — | &#126;1000 | Plastic | MF |
 | Toksen3D | 5 kg bulk | 5 kg | — | — | — | &#126;1300 | Plastic | MF |
+
+### Spools U
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Ultimachine | PLA | 1 kg | 203 | 53 | 71 | 345 | Plastic | TH |
+
+### Spools V
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | VO3D | High Impact PLA 1 kg | 1 kg | &#126;200 | — | &#126;65 | — | Plastic | EST |
 | Voxel | PETG+ | 1 kg | 200 | 54 | 65 | 214 | Plastic | OS |
+
+### Spools X
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | XYZ Da Vinci | Proprietary cart. | 600 g | 165 | 50 | 53 | — | Plastic | ID |
 | XYZ Junior | Proprietary cart. | 600 g | 170 | 53 | 55 | — | Plastic | ID |
 | XZN | PETG | 1 kg | 195 | 56 | 58 | 135 | Plastic | OS |
+
+### Spools Z
+
+| Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
+|---|---|---|---|---|---|---|---|---|
 | Ziro | PLA | 1 kg | &#126;200 | &#126;54 | &#126;65 | 226 | Plastic | TH |
 
 ## About the numbers
@@ -292,4 +433,4 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 - Prices and company details in the notes were gathered in 2026 and may be out of date.
 - Source codes: **MF** Manufacturer; **OS** OnlySpoolz.com, measured with calipers; **TH** Thrinter / MatterHackers database; **ID** iDig3Dprinting.co.uk; **3J** 3DJake AMS guide; **MH** MatterHackers knowledge base; **CM** Community measurement; **EST** Estimate based on a typical spool, not confirmed; **AM, PR** Not explained in the original list.
 
-This page and the PDFs are rebuilt from the files in [data](data). Edit those, not this page.
+This page, the web page and the PDFs are rebuilt from the files in [data](data). Edit those, not this page.

@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filament Reference</title>
+<meta name="description" content="3D printer filament brands by country, and spool sizes.">
+<style>
+:root { color-scheme: light dark; --bg:#fff; --text:#1a1a2e; --soft:#5a6072; --line:#d5d9e4; --stripe:#f4f6fc; --head:#1a1a2e; --headtext:#fff; --accent:#3350d4; }
+@media (prefers-color-scheme: dark) { :root { --bg:#12141c; --text:#e8eaf2; --soft:#a3a9ba; --line:#333849; --stripe:#191c27; --head:#2a3050; --headtext:#fff; --accent:#9aaeff; } }
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, "Segoe UI", sans-serif; }
+header { padding: 12px 16px 10px; border-bottom: 1px solid var(--line); }
+h1 { display: inline; font-size: 20px; margin: 0 12px 0 0; }
+header p { display: inline; margin: 0; color: var(--soft); font-size: 13px; }
+a { color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+button, input { font: inherit; color: inherit; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; min-height: 36px; }
+button { cursor: pointer; }
+button[aria-pressed=true] { background: var(--head); color: var(--headtext); border-color: var(--head); }
+input { flex: 1 1 180px; max-width: 320px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+#count { color: var(--soft); font-size: 13px; }
+.links { margin-left: auto; font-size: 13px; display: flex; gap: 14px; flex-wrap: wrap; }
+/* Only this box scrolls, so the headings inside it stay put. */
+main { flex: 1; min-height: 0; overflow: auto; }
+main:focus-visible { outline-offset: -2px; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); }
+thead th { position: sticky; top: 0; z-index: 2; background: var(--head); color: var(--headtext); white-space: nowrap; font-size: 13px; }
+tbody th { position: sticky; left: 0; z-index: 1; background: var(--bg); font-weight: 600; min-width: 110px; }
+thead th:first-child { left: 0; z-index: 3; }
+tbody tr:nth-child(even) > * { background: var(--stripe); }
+td.n { white-space: nowrap; font-variant-numeric: tabular-nums; }
+td.w { min-width: 260px; }
+.about { padding: 12px 16px; color: var(--soft); font-size: 13px; max-width: 80ch; }
+[hidden] { display: none !important; }
+@media (max-width: 640px) { header { padding: 8px 10px; } nav { margin-top: 6px; } .links { margin-left: 0; } th, td { padding: 6px 8px; font-size: 14px; } tbody th { min-width: 92px; max-width: 120px; overflow-wrap: anywhere; } }
+</style>
+</head>
+<body>
+<header>
+<h1>Filament Reference</h1><p>175 brands · 34 countries · 206 spool sizes · updated December 13, 2026</p>
+<nav>
+<button data-tab="spools" aria-pressed="true">Spool sizes</button>
+<button data-tab="makers" aria-pressed="false">Manufacturers</button>
+<button data-tab="fits" aria-pressed="false">What fits</button>
+<input id="q" type="search" placeholder="Search this list" aria-label="Search this list">
+<span id="count" role="status"></span>
+<span class="links"><a href="pdf/filament-spool-sizes.pdf">Spool PDF</a><a href="pdf/filament-manufacturers.pdf">Manufacturer PDF</a><a href="https://github.com/Sib6019/Filament-Spool-Data/issues/new?template=suggestion.yml">Suggest a change</a></span>
+</nav>
+</header>
+<main tabindex="0" aria-label="List">
+<section id="spools"><table><thead><tr><th scope="col">Brand</th><th scope="col">Product</th><th scope="col">Filament</th><th scope="col">OD mm</th><th scope="col">ID mm</th><th scope="col">Width mm</th><th scope="col">Empty g</th><th scope="col">Spool</th><th scope="col">Source</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><th scope="row">3D Meta</th><td class="n">PLA 1 kg (AU)</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">3dmeta.com.au</td></tr>
+<tr><th scope="row">3D Printz</th><td class="n">PLA / PETG / ABS 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">manufacturer; ±0.03mm tol; stocks Fiberlogy, Wham Bam, Micro Swiss, BondTech</td></tr>
+<tr><th scope="row">3D Solutech</th><td class="n">Standard</td><td class="n">1 kg</td><td class="n">199</td><td class="n">57</td><td class="n">65</td><td class="n">173</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">3D Supply Source</th><td class="n">PLA/PETG</td><td class="n">1 kg</td><td class="n">199</td><td class="n">57</td><td class="n">65</td><td class="n">173</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">3DE Premium PLA</th><td class="n">Cardboard</td><td class="n">1 kg</td><td class="n">197</td><td class="n">52.5</td><td class="n">63</td><td class="n">136</td><td class="n">Cardboard</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">3DE Premium PLA</th><td class="n">Plastic</td><td class="n">1 kg</td><td class="n">197</td><td class="n">52.9</td><td class="n">64</td><td class="n">181</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">3DGenius / Dikale 3D</th><td class="n">250 g mini</td><td class="n">250 g</td><td class="n">140</td><td class="n">58</td><td class="n">43</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">3DJake</th><td class="n">500g / ASA/PCTG</td><td class="n">500 g–1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">3DJake</th><td class="n">niceBIO / TPU A95</td><td class="n">750 g</td><td class="n">200</td><td class="n">~53</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">3DJake ASA</th><td class="n">2.3 kg large</td><td class="n">2.3 kg</td><td class="n">299</td><td class="n">53</td><td class="n">102</td><td class="n">604</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">3Dom / 3D Fuel</th><td class="n">All materials</td><td class="n">1 kg</td><td class="n">203</td><td class="n">50</td><td class="n">73</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">3DQF</th><td class="n">PLA / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">70</td><td class="n">~65</td><td class="n">—</td><td class="n">Cardboard Mk19</td><td class="n">MF/EST</td><td class="w">Greater Manchester; 70mm ID = very wide; reduces to ~64mm with July 2024 printed insert; AMS needs adapter; all components UK-made; 0.03mm tol</td></tr>
+<tr><th scope="row">3DTomorrow</th><td class="n">PLA / CF-PLA 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">EST</td><td class="w">manufacturer + print service; ±0.03mm tol; recyclable cardboard spool</td></tr>
+<tr><th scope="row">add:north</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">~53</td><td class="n">41</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">add:north</th><td class="n">750 g</td><td class="n">750 g</td><td class="n">200</td><td class="n">~53</td><td class="n">53</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">add:north</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Alfawise</th><td class="n">Plastic Spool 1</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55.8</td><td class="n">67</td><td class="n">152</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Alfawise</th><td class="n">Plastic Spool 2</td><td class="n">1 kg</td><td class="n">199</td><td class="n">57.2</td><td class="n">63</td><td class="n">196</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">American Filament</th><td class="n">All 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">52</td><td class="n">67</td><td class="n">210–220</td><td class="n">Plastic HIPS</td><td class="n">MF</td><td class="w">Huntsville AL; mfr FAQ: 200/52/67mm, 210–220g; community data claims 310–320g</td></tr>
+<tr><th scope="row">Amolen / TecSonar</th><td class="n">250 g mini</td><td class="n">250 g</td><td class="n">~140</td><td class="n">~52</td><td class="n">~35</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">CM</td><td class="w">very narrow; spacer needed</td></tr>
+<tr><th scope="row">Atomic Filament</th><td class="n">2015 batch</td><td class="n">1 kg</td><td class="n">204</td><td class="n">52</td><td class="n">72</td><td class="n">319</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Atomic Filament</th><td class="n">2016 batch</td><td class="n">1 kg</td><td class="n">201</td><td class="n">52</td><td class="n">74</td><td class="n">306</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Aurapol</th><td class="n">PLA 1 kg (CZ)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55</td><td class="n">70</td><td class="n">225</td><td class="n">Plastic</td><td class="n">OS/PR</td><td class="w">Znojmo</td></tr>
+<tr><th scope="row">Azure Film</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">198</td><td class="n">55</td><td class="n">50</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Azure Film</th><td class="n">650–750 g</td><td class="n">650–750 g</td><td class="n">200</td><td class="n">55</td><td class="n">63.4</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Azure Film</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55</td><td class="n">63.4</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Bambu Lab</th><td class="n">Standard 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55</td><td class="n">67</td><td class="n">~140</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Bavaria Filaments</th><td class="n">Standard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">~67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">BIQU</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Bolson Materials</th><td class="n">ABS / ASA 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Brazil, Indiana; dist. by Argyle Materials; engineering ABS/ASA</td></tr>
+<tr><th scope="row">bq</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">176</td><td class="n">44</td><td class="n">76</td><td class="n">218</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">CC3D</th><td class="n">PETG</td><td class="n">1 kg</td><td class="n">198</td><td class="n">54</td><td class="n">62</td><td class="n">162</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">CCTREE</th><td class="n">PLA / Wood / TPU</td><td class="n">1 kg</td><td class="n">195</td><td class="n">55</td><td class="n">~60</td><td class="n">—</td><td class="n">Plastic</td><td class="n">AM</td><td class="w">195mm OD is below AMS 197mm min, will NOT fit AMS; QIDI BOX needs a spool adapter at 195mm</td></tr>
+<tr><th scope="row">colorFabb</th><td class="n">750g–1.5kg plastic</td><td class="n">750 g–1.5 kg</td><td class="n">200</td><td class="n">52–53</td><td class="n">55–68</td><td class="n">~236</td><td class="n">Plastic</td><td class="n">ID/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">colorFabb</th><td class="n">Cardboard</td><td class="n">600–750 g</td><td class="n">200</td><td class="n">52</td><td class="n">55</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">3J</td><td class="w">needs AMS adapter ring</td></tr>
+<tr><th scope="row">colorFabb nGen</th><td class="n">2.2 kg</td><td class="n">2.2 kg</td><td class="n">300</td><td class="n">52</td><td class="n">100</td><td class="n">604</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Copper 3D</th><td class="n">250 g / 500 g</td><td class="n">250–500 g</td><td class="n">200</td><td class="n">~52</td><td class="n">52</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Creality</th><td class="n">PLA 1 kg</td><td class="n">1 kg</td><td class="n">198</td><td class="n">56</td><td class="n">65</td><td class="n">135</td><td class="n">Cardboard</td><td class="n">OS/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Creality</th><td class="n">200 g mini</td><td class="n">200 g</td><td class="n">141</td><td class="n">55</td><td class="n">38</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">CREAMELT</th><td class="n">TPU-R / COC 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Davos; TPU-R from recycled ski boots made with disability workshop ARGO; uses alpaplastic IT spools; COC optical-grade</td></tr>
+<tr><th scope="row">DasFilament</th><td class="n">PLA</td><td class="n">800 g</td><td class="n">200</td><td class="n">52</td><td class="n">53</td><td class="n">211</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Dremel DigiLab</th><td class="n">PLA/ECO-ABS/PETG 750g</td><td class="n">750 g</td><td class="n">181</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">RFID proprietary spool; 181mm OD / 55mm wide; McMaster-confirmed; PLA/ECO-ABS/PETG/Silk/Matte. NOT AMS-compatible (181mm &lt; 197mm min). 3PI Tech Solutions</td></tr>
+<tr><th scope="row">Dremel DigiLab</th><td class="n">Nylon 500g</td><td class="n">500 g</td><td class="n">180</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">RFID proprietary spool; 180mm OD / 55mm wide; McMaster-confirmed; 3D45 only for Nylon. NOT AMS-compatible</td></tr>
+<tr><th scope="row">DrPrintsAlot</th><td class="n">PLA+ / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Michigan; OEM mold est.; no official dims published</td></tr>
+<tr><th scope="row">Elegoo</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">64</td><td class="n">160</td><td class="n">Plastic</td><td class="n">OS/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Ensina</th><td class="n">Silk PLA</td><td class="n">1 kg</td><td class="n">195</td><td class="n">55</td><td class="n">60</td><td class="n">156</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Eryone</th><td class="n">PLA cardboard</td><td class="n">250 g</td><td class="n">149</td><td class="n">~52</td><td class="n">38</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Eryone</th><td class="n">PLA plastic</td><td class="n">250 g</td><td class="n">150</td><td class="n">~52</td><td class="n">~35</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">eSun</th><td class="n">eSpool+ 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">212</td><td class="n">Plastic</td><td class="n">PR</td><td class="w">eSpool+ recyclable</td></tr>
+<tr><th scope="row">eSun</th><td class="n">2.5 kg large</td><td class="n">2.5 kg</td><td class="n">~242</td><td class="n">~63</td><td class="n">~100</td><td class="n">634</td><td class="n">Plastic</td><td class="n">PR</td><td class="w">—</td></tr>
+<tr><th scope="row">eSun</th><td class="n">PLA/ABS clear</td><td class="n">1 kg</td><td class="n">200</td><td class="n">52</td><td class="n">64</td><td class="n">253</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">eSun</th><td class="n">Inland</td><td class="n">1 kg</td><td class="n">199</td><td class="n">53</td><td class="n">67</td><td class="n">224</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">eSun</th><td class="n">PLA+ cardboard</td><td class="n">1 kg</td><td class="n">—</td><td class="n">54</td><td class="n">62</td><td class="n">147–171</td><td class="n">Cardboard</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">eSun</th><td class="n">3 kg large</td><td class="n">3 kg</td><td class="n">270</td><td class="n">50</td><td class="n">100</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Extrudr</th><td class="n">750–800 g</td><td class="n">750–800 g</td><td class="n">200</td><td class="n">53</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J/CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Extrudr</th><td class="n">1 kg – 1.1 kg</td><td class="n">1–1.1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">68</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J/CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Extrudr</th><td class="n">large, up to 9 kg</td><td class="n">up to 9 kg</td><td class="n">varies</td><td class="n">~52</td><td class="n">varies</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Feel-Color</th><td class="n">PLA 1 kg (IT)</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Italy; active status unconfirmed 2026</td></tr>
+<tr><th scope="row">Fiberforce</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">~52</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberlogy</th><td class="n">ASA (new spool)</td><td class="n">750 g</td><td class="n">200</td><td class="n">54</td><td class="n">58</td><td class="n">292</td><td class="n">Plastic</td><td class="n">OS/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberlogy</th><td class="n">Easy PLA (old)</td><td class="n">850 g</td><td class="n">200</td><td class="n">52</td><td class="n">83.5</td><td class="n">330</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberlogy</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">54</td><td class="n">58</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberon (Polymaker)</th><td class="n">2–3 kg large</td><td class="n">2–3 kg</td><td class="n">250</td><td class="n">55</td><td class="n">117</td><td class="n">370–425</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberon (Polymaker)</th><td class="n">5 kg large</td><td class="n">5 kg</td><td class="n">300</td><td class="n">32</td><td class="n">160</td><td class="n">819</td><td class="n">PP Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamax</th><td class="n">PLA 1 kg (IR)</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Iran; startup; domestic market only</td></tr>
+<tr><th scope="row">Filament PM</th><td class="n">ASA 750 g</td><td class="n">750 g</td><td class="n">203</td><td class="n">50</td><td class="n">90</td><td class="n">226</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Filament Unger</th><td class="n">PLA/PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">southern Germany; domestic mfr; custom spool w/ clip files on MakerWorld; dims TBD</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">300–500 g</td><td class="n">300–500 g</td><td class="n">200</td><td class="n">50</td><td class="n">40</td><td class="n">160</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">750 g</td><td class="n">750 g</td><td class="n">200</td><td class="n">50</td><td class="n">56</td><td class="n">170</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">1 kg (Apr 2025+)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">62</td><td class="n">68</td><td class="n">180</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">ReFill</td><td class="n">varies</td><td class="n">185</td><td class="n">82.5</td><td class="n">60</td><td class="n">34</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">2.3 kg cardboard</td><td class="n">2.3 kg</td><td class="n">300</td><td class="n">52</td><td class="n">93</td><td class="n">420</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">2.3 kg recycled</td><td class="n">2.3 kg</td><td class="n">300</td><td class="n">52</td><td class="n">100</td><td class="n">600</td><td class="n">Recycled Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">4.5 kg</td><td class="n">4.5 kg</td><td class="n">350</td><td class="n">52</td><td class="n">100</td><td class="n">780</td><td class="n">Recycled Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">8.5 kg</td><td class="n">8.5 kg</td><td class="n">355</td><td class="n">36</td><td class="n">167</td><td class="n">1020</td><td class="n">Recycled Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamex</th><td class="n">0.5 kg</td><td class="n">500 g</td><td class="n">162</td><td class="n">30.5</td><td class="n">57.5</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">Fillamentum</th><td class="n">500–750 g</td><td class="n">500–750 g</td><td class="n">200</td><td class="n">53</td><td class="n">55</td><td class="n">235</td><td class="n">Plastic</td><td class="n">OS/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Fillamentum</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">68</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">FiloAlfa</th><td class="n">PLA / ABS 700 g</td><td class="n">700 g</td><td class="n">~200</td><td class="n">~52</td><td class="n">~55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">MAIP Group/MAIP Compounding; 3D printing since 2021; 250g/700g/1kg; PP-CF, AlfaOmnia tech grades; BioFlex medical TPE</td></tr>
+<tr><th scope="row">FiloAlfa</th><td class="n">PLA / ABS 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">anti-backlash clip on Thingiverse for PP-CF/rigid filaments</td></tr>
+<tr><th scope="row">FiloAlfa</th><td class="n">PLA / ABS 250 g</td><td class="n">250 g</td><td class="n">~150</td><td class="n">~52</td><td class="n">~35</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">small spool; BioFlex medical TPE also available in 250g</td></tr>
+<tr><th scope="row">FormFutura</th><td class="n">ReForm rPLA 750 g</td><td class="n">750 g</td><td class="n">200</td><td class="n">56</td><td class="n">52</td><td class="n">165</td><td class="n">Cardboard</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">FormFutura</th><td class="n">500 g refill</td><td class="n">500 g</td><td class="n">200</td><td class="n">~56</td><td class="n">40</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">3J</td><td class="w">needs AMS adapter ring</td></tr>
+<tr><th scope="row">Francofil</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">~53</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Francofil</th><td class="n">750 g – 1 kg</td><td class="n">750 g–1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Fremover</th><td class="n">PLA+ / PLA / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Fremover LLC; Medley FL — Miami metro; brand tagline: Global Electronics; PLA+ flagship; 1.75mm ±0.03mm; vacuum-sealed; sold via Amazon/Walmart/own site + SUPPLIES3D bundle w/ IIID MAX + DynaLabs; “USA Made” claim unverified independently; quality reports mixed; spool dims not published</td></tr>
+<tr><th scope="row">Funflag</th><td class="n">Standard</td><td class="n">1 kg</td><td class="n">197</td><td class="n">55</td><td class="n">66</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">FusRock</th><td class="n">All materials</td><td class="n">1 kg</td><td class="n">200</td><td class="n">50</td><td class="n">64</td><td class="n">228</td><td class="n">PC (120°C)</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">GEEETECH</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">198</td><td class="n">~53</td><td class="n">60</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Gizmo Dorks</th><td class="n">200 g sample</td><td class="n">200 g</td><td class="n">130</td><td class="n">38</td><td class="n">51</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Gizmo Dorks</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">195</td><td class="n">55</td><td class="n">63</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Gizmo Dorks</th><td class="n">5 kg large</td><td class="n">5 kg</td><td class="n">298</td><td class="n">32</td><td class="n">156</td><td class="n">—</td><td class="n">Plastic HIPS</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Goedis</th><td class="n">Standard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">Hatchbox</th><td class="n">ABS 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">32</td><td class="n">62</td><td class="n">226</td><td class="n">Plastic</td><td class="n">TH/MH</td><td class="w">—</td></tr>
+<tr><th scope="row">Hatchbox</th><td class="n">ABS 1 lb</td><td class="n">1 lb</td><td class="n">163</td><td class="n">32</td><td class="n">61</td><td class="n">157</td><td class="n">Plastic</td><td class="n">TH/MH</td><td class="w">—</td></tr>
+<tr><th scope="row">Honeycomb Drone</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">220</td><td class="n">52</td><td class="n">53</td><td class="n">183</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">ICE Filaments</th><td class="n">PLA 750 g</td><td class="n">750 g</td><td class="n">198</td><td class="n">53</td><td class="n">56</td><td class="n">206</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">iDig3Dprinting</th><td class="n">All materials</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53</td><td class="n">70</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">Inkolor</th><td class="n">PLA / PETG / ASA 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">18+ yrs in print supplies; CO2-neutral shipping via Swiss Post pro clima; PLA/PETG/ABS/TPU/Nylon/ASA</td></tr>
+<tr><th scope="row">Inland / eSun</th><td class="n">MicroCenter</td><td class="n">1 kg</td><td class="n">200</td><td class="n">53.5</td><td class="n">66</td><td class="n">224</td><td class="n">Plastic</td><td class="n">ID/TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Inslogic</th><td class="n">200 g mini</td><td class="n">200 g</td><td class="n">135</td><td class="n">63</td><td class="n">40</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">CM</td><td class="w">large ID needs custom adapter</td></tr>
+<tr><th scope="row">Invent-a-Part</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">198</td><td class="n">57</td><td class="n">74</td><td class="n">227</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">iSANMATE</th><td class="n">PLA Wood</td><td class="n">1 kg</td><td class="n">198</td><td class="n">58</td><td class="n">63</td><td class="n">185</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Jayo</th><td class="n">PLA cardboard</td><td class="n">1.1 kg</td><td class="n">195</td><td class="n">54</td><td class="n">57</td><td class="n">125</td><td class="n">Cardboard</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Jessie (Printed Solid)</th><td class="n">PLA / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">—</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF/EST</td><td class="w">Newark DE; Prusa Research subsidiary; fully domestic supply chain DE/NE/IL/IN; AMS-compatible; slightly smaller hub — needs custom Bambu adapter</td></tr>
+<tr><th scope="row">JustPLA</th><td class="n">Chroma Line PLA</td><td class="n">1 kg</td><td class="n">180</td><td class="n">57</td><td class="n">93</td><td class="n">197</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Kingroon</th><td class="n">PLA (large hub)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">75</td><td class="n">85</td><td class="n">135</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Kingroon</th><td class="n">PLA 1000g (std hub)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">54</td><td class="n">65</td><td class="n">154</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">LDO</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">196</td><td class="n">54</td><td class="n">65</td><td class="n">160</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">LDO</th><td class="n">ABS</td><td class="n">1 kg</td><td class="n">195</td><td class="n">55</td><td class="n">60</td><td class="n">158.5</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Lyten</th><td class="n">PA1205 (graphene PA12)</td><td class="n">1 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">San Jose CA; graphene-reinforced PA12; 117MPa XY tensile; 162°C HDT; pre-order Apr 2026; spool dims TBD</td></tr>
+<tr><th scope="row">MadeSolid</th><td class="n">PET+</td><td class="n">1 kg</td><td class="n">203</td><td class="n">53</td><td class="n">71</td><td class="n">345</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Magic Filament</th><td class="n">PLA / ABS 1 kg (IR)</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Iran; filament-focused manufacturer; sanctions limit export; domestic market only</td></tr>
+<tr><th scope="row">Makerbot</th><td class="n">Standard</td><td class="n">0.9 kg</td><td class="n">203</td><td class="n">50.8</td><td class="n">76.2</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">Replicator; near-standard OD but imperial dimensions</td></tr>
+<tr><th scope="row">MatterHackers</th><td class="n">Build Series</td><td class="n">1 kg</td><td class="n">198</td><td class="n">55</td><td class="n">65</td><td class="n">212</td><td class="n">Plastic</td><td class="n">MH</td><td class="w">—</td></tr>
+<tr><th scope="row">MatterHackers</th><td class="n">Pro Series</td><td class="n">1 kg</td><td class="n">198</td><td class="n">53</td><td class="n">72</td><td class="n">312</td><td class="n">Plastic</td><td class="n">MH</td><td class="w">—</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">PLA Easy Print 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">—</td><td class="n">65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">distributor; stocks PLA/CF-PLA/metal-fill/conductive/support filaments; PLA: 200mm OD/50–65mm wide cardboard; HIPS support: 198mm OD/78mm wide — slightly below AMS min; Aquasys + PSU breakaway also stocked</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">CF/Metal-fill PLA 500g</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">50–65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">industrial distributor; stocks engineering-grade filament incl. Ultem/PEEK/PPSU/PVDF via separate catalog pages; 2.85mm also avail on most SKUs</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">PLA / CF 3 kg bulk</td><td class="n">3 kg</td><td class="n">300</td><td class="n">—</td><td class="n">100</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">bulk spool; $158–238/spool; also 2kg SS/Fe-fill on 300mm plastic spool; Conductive/Static-Dissipative grades also stocked</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">Aquasys 120 (support)</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">water-soluble support; 80°C dissolve; needs heated build chamber; for ABS/ASA/Nylon/PETG/PP/TPU; 1.75+2.85mm; #3664N18 $104/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">Aquasys GP (support)</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">water-soluble support; room-temp dissolve; no heated chamber; for PLA/PETG/PET; 1.75+2.85mm; #3664N21 $73/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">Aquasys 180 (support)</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">water-soluble support; 80°C dissolve; heated chamber req.; for PEEK/PEI/PEKK/PPS/PPSU; 1.75+2.85mm; #3664N23 $209/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">HIPS support</td><td class="n">1 kg</td><td class="n">198</td><td class="n">—</td><td class="n">78</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">limonene-soluble support; for ABS/ASA; no heated chamber; 1.75+2.85mm; 198mm OD; #3664N36 $75/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">PSU Breakaway (support)</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">35</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">snap-off support; for PEEK/PEI/PEKK/PSU/PPSU; 350–380°C print temp; no solvent; #3664N13 $147/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ABS/SMA 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">styrene additive reduces warping; strong layer bonds; 1.75+2.85mm; #1317N157; no longer available (was $34/spool)</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ABS static-dissip. 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">static-dissipative; 1×10⁷–1×10⁹ Ω/sq; 8,410 psi tensile; #3481N13 $131.25/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ABS UL94 V-0 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">UL 94 V-0 flame retardant; 6,520 psi; #3665N411 $80/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ABS/PC UL94 V-0 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">ABS/polycarbonate blend; UL 94 V-0; 8,700 psi; 125°C max; #3665N15 $93/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">CF-ABS 750g</td><td class="n">750 g</td><td class="n">195</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">carbon fiber-filled; 195mm OD — slightly below AMS min; abrasive nozzle required; #1317N311 $48/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ABS standard 750g</td><td class="n">750 g</td><td class="n">198</td><td class="n">—</td><td class="n">62</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">standard ABS; 198mm OD; #1317N415 $55/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">Nylon 6/66 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">8,700 psi; Durometer 60D; 85°C max; wear-resistant; 1.75mm; #3483N1 $85/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">CF-Nylon 500g</td><td class="n">500 g</td><td class="n">200</td><td class="n">—</td><td class="n">65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">15,225 psi tensile; 215°C max exposure; abrasion-resistant nozzle req.; 1.75mm; #3483N6 $46/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">GF-Nylon 6 2kg</td><td class="n">2 kg</td><td class="n">250</td><td class="n">—</td><td class="n">117</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">250mm OD — exceeds AMS/QIDI BOX; fiberglass-filled; 11,950 psi; 1.75+2.85mm; #3483N32 $106/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">PC standard 500g</td><td class="n">500 g</td><td class="n">195</td><td class="n">—</td><td class="n">40</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">195mm OD; only 40mm wide — narrowest non-support spool in McMaster lineup; 8,990 psi; 135°C max; #1317N322 $46/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">CF-PC 750g</td><td class="n">750 g</td><td class="n">195</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">195mm OD; 10,580 psi; abrasion-resistant nozzle req.; 1.75+2.85mm; #1317N353 $96/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">PC static-dissip. 750g</td><td class="n">750 g</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">75mm wide = exceeds AMS+QIDI BOX; 1×10⁷–1×10⁹ Ω/sq; 9,860 psi; 135°C max; #3481N25 $104/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">GF-PC UL94 V-0 700g</td><td class="n">700 g</td><td class="n">200</td><td class="n">—</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">fiberglass-filled; UL 94 V-0 flame retardant; 5,300 psi; 124°C max; 0.6mm min nozzle; 1.75+2.85mm; #4663N11 $100/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">TPU 85A / 95A 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">—</td><td class="n">70</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">70mm wide = exceeds AMS 68mm limit, fits QIDI BOX 72mm; 85A or 95A; 1.75+2.85mm; #5020N805 $77/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">Conductive TPU 90A 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">—</td><td class="n">50</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">conductive 1.5×10³ Ω·cm; Durometer 90A; 1.75+2.85mm; #3516N11 $151/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ASA 1kg (1.75mm)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">—</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">UV+impact resistant; 75mm wide = exceeds AMS 68mm + QIDI BOX 72mm; 6,520 psi; 95°C max; #1317N541 $50/spool</td></tr>
+<tr><th scope="row">McMaster-Carr</th><td class="n">ASA 1kg (2.85mm)</td><td class="n">1 kg</td><td class="n">198</td><td class="n">—</td><td class="n">78</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">UV+impact resistant; 198mm OD; 78mm wide = exceeds all enclosed systems; 2.85mm dia; #1317N548 $53/spool</td></tr>
+<tr><th scope="row">McMaster3D</th><td class="n">PLA / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Langhorne PA; founded 2019; 30+ printers; PLA/ABS/PET/Nylon/CF/Wood-fill; print service + filament brand; unrelated to McMaster-Carr industrial supply</td></tr>
+<tr><th scope="row">Mika3D</th><td class="n">Silk PLA</td><td class="n">1 kg</td><td class="n">196</td><td class="n">53</td><td class="n">62</td><td class="n">149</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">MIKA3D / BUD3D</th><td class="n">250g (shared mold)</td><td class="n">250 g</td><td class="n">150</td><td class="n">53</td><td class="n">35</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">same spool mold as Tttyt</td></tr>
+<tr><th scope="row">MonoPrice</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">194</td><td class="n">39</td><td class="n">78</td><td class="n">221</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Nexeo</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">~52</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">NinjaFlex / NinjaTek</th><td class="n">500 g</td><td class="n">500 g</td><td class="n">200</td><td class="n">52</td><td class="n">54</td><td class="n">329</td><td class="n">Plastic</td><td class="n">TH/ID</td><td class="w">—</td></tr>
+<tr><th scope="row">NinjaFlex / NinjaTek</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">202</td><td class="n">52</td><td class="n">75</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Nobufil</th><td class="n">850 g – 1 kg</td><td class="n">850 g–1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">68</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Otsuka Chem. (Poticon)</th><td class="n">NTL34M/NTL34MB/NTL36</td><td class="n">1 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">Osaka; TISMO potassium titanate fiber composite; 1.75mm ±0.05mm; NTL34M 114MPa/129.9°C HDT; NTL34MB (black) 152°C HDT; NTL36 145 MPa/139.2°C HDT; no hardened nozzle req.; spool dims TBD</td></tr>
+<tr><th scope="row">Otsuka Chem. (Poticon)</th><td class="n">RT4 (high heat)</td><td class="n">1 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">PEEK/PEI-class heat resistance; 266.8°C HDT @0.45MPa; density 1.51 g/cm³; Tg 89°C; validated on Gutenberg G-ZERO; spool dims TBD</td></tr>
+<tr><th scope="row">Overture</th><td class="n">Matte PLA</td><td class="n">1 kg</td><td class="n">200</td><td class="n">56</td><td class="n">67</td><td class="n">162</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Overture</th><td class="n">PLA standard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55</td><td class="n">65</td><td class="n">171</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">OVV3D</th><td class="n">Silk PLA cardboard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">75</td><td class="n">~65</td><td class="n">130</td><td class="n">Cardboard</td><td class="n">OS/PR</td><td class="w">needs AMS adapter ring</td></tr>
+<tr><th scope="row">Pivot AM</th><td class="n">Ultem / PC 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Pella Iowa; PCABS, PC, Ultem 9085/1010 + support materials; dist. by Argyle Materials</td></tr>
+<tr><th scope="row">Polymaker</th><td class="n">500 g plastic</td><td class="n">500 g</td><td class="n">200</td><td class="n">~55</td><td class="n">65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Polymaker</th><td class="n">750 g plastic</td><td class="n">750 g</td><td class="n">200</td><td class="n">~55</td><td class="n">50</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Polymaker</th><td class="n">1 kg plastic</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~55</td><td class="n">65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Polymaker</th><td class="n">3 kg</td><td class="n">3 kg</td><td class="n">~250</td><td class="n">~55</td><td class="n">~90</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Polymaker PolyTerra</th><td class="n">1 kg cardboard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">56</td><td class="n">67</td><td class="n">147</td><td class="n">Cardboard</td><td class="n">OS</td><td class="w">needs AMS adapter ring</td></tr>
+<tr><th scope="row">PP3DP / Tiertime</th><td class="n">Standard</td><td class="n">500 g</td><td class="n">200</td><td class="n">52</td><td class="n">56</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">—</td></tr>
+<tr><th scope="row">Priline</th><td class="n">PLA / CF / Wood / TPU</td><td class="n">1 kg</td><td class="n">200</td><td class="n">56</td><td class="n">72</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">founded 2013; MF-confirmed 7.87/2.83/2.20in = 200/72/56mm; 72mm W EXCEEDS AMS 68mm limit, fits QIDI BOX 72mm exactly; ±0.02mm PLA; CCD closed-loop QC; PLA/TPU/Wood/CF-PLA/PETG/ASA/PC/Silk/Flex/Glow</td></tr>
+<tr><th scope="row">PrintBed</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">200</td><td class="n">57</td><td class="n">64</td><td class="n">217</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Proto-pasta</th><td class="n">500 g cardboard</td><td class="n">500 g</td><td class="n">200</td><td class="n">~52</td><td class="n">~55</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">3J</td><td class="w">old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit</td></tr>
+<tr><th scope="row">Proto-pasta</th><td class="n">1 kg cardboard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">3J</td><td class="w">old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit</td></tr>
+<tr><th scope="row">Prusament</th><td class="n">PETG 1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">51</td><td class="n">68</td><td class="n">205</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Prusament</th><td class="n">2 kg</td><td class="n">2 kg</td><td class="n">200</td><td class="n">52</td><td class="n">123</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">purefil</th><td class="n">PLA / PETG / ABS 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Switzerland’s largest filament shop+mfr; custom colors; technical+composite grades; reusable spool option</td></tr>
+<tr><th scope="row">Push Plastic</th><td class="n">1 kg metric (AMS-OK)</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~52</td><td class="n">~68</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">Springdale AR; FAQ confirms AMS-compatible; SAM.GOV CAGE 8CH52; PLA/PETG/PCTG/ABS/ASA/HIPS/Nylon/PC+PBT/CF/PEI/PMMA/TPU/support; up to 25kg spools</td></tr>
+<tr><th scope="row">Push Plastic</th><td class="n">1 kg imperial</td><td class="n">1 kg</td><td class="n">203.2</td><td class="n">50.8</td><td class="n">76.2</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">8in OD / 2in ID / 3in W = 203.2/50.8/76.2mm; exceeds AMS 202mm max</td></tr>
+<tr><th scope="row">Push Plastic</th><td class="n">MasterSpool refill</td><td class="n">varies</td><td class="n">203.2</td><td class="n">50.8</td><td class="n">50.8</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">refill: 8/2/2in = 203.2/50.8/50.8mm; exceeds AMS</td></tr>
+<tr><th scope="row">QIDI</th><td class="n">QIDI BOX range</td><td class="n">1 kg</td><td class="n">195–202</td><td class="n">~52–55</td><td class="n">50–72</td><td class="n">—</td><td class="n">Plastic only</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">R3D</th><td class="n">800 g – 1 kg</td><td class="n">800 g–1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">64.8</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Re-Pet3D</th><td class="n">750 g</td><td class="n">750 g</td><td class="n">201</td><td class="n">~52</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Recyclingfabrik</th><td class="n">rPLA / rPETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">~150</td><td class="n">rPLA spool</td><td class="n">EST</td><td class="w">Braunschweig; 100% recycled; MultiSpool made from own rPLA; ~150g; AMS-compatible; accepts waste for credits</td></tr>
+<tr><th scope="row">Reprapper / Octave</th><td class="n">ABS (old)</td><td class="n">1 kg</td><td class="n">161</td><td class="n">32</td><td class="n">90</td><td class="n">157–168</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Robox SmartReel</th><td class="n">Proprietary</td><td class="n">600 g</td><td class="n">172</td><td class="n">25</td><td class="n">80</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">Cel Robox; snap-fit proprietary</td></tr>
+<tr><th scope="row">Sainsmart</th><td class="n">TPU (black)</td><td class="n">800 g</td><td class="n">199</td><td class="n">57</td><td class="n">65</td><td class="n">173</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Sainsmart</th><td class="n">TPU (white wide)</td><td class="n">800 g</td><td class="n">162</td><td class="n">32</td><td class="n">84</td><td class="n">153</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">250 g cardboard</td><td class="n">250 g</td><td class="n">140</td><td class="n">52</td><td class="n">44</td><td class="n">80</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">250 g plastic</td><td class="n">250 g</td><td class="n">140</td><td class="n">52</td><td class="n">44</td><td class="n">120</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">500 g plastic</td><td class="n">500 g</td><td class="n">200</td><td class="n">52</td><td class="n">55</td><td class="n">240</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">1 kg plastic</td><td class="n">1 kg</td><td class="n">200</td><td class="n">52</td><td class="n">67</td><td class="n">260</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">1 kg cardboard</td><td class="n">1 kg</td><td class="n">200</td><td class="n">52</td><td class="n">67</td><td class="n">180</td><td class="n">Cardboard</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">2 kg</td><td class="n">2 kg</td><td class="n">300</td><td class="n">52</td><td class="n">100</td><td class="n">420–600</td><td class="n">Cardboard/Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">4.5 kg</td><td class="n">4.5 kg</td><td class="n">350</td><td class="n">52</td><td class="n">100</td><td class="n">780</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum Filaments</th><td class="n">8 kg</td><td class="n">8 kg</td><td class="n">355</td><td class="n">36</td><td class="n">167</td><td class="n">1020</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">—</td></tr>
+<tr><th scope="row">Stronghero 3D</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">199</td><td class="n">75</td><td class="n">60</td><td class="n">154</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">SUNLU</th><td class="n">PLA blue/grey</td><td class="n">1 kg</td><td class="n">195</td><td class="n">63</td><td class="n">55</td><td class="n">163</td><td class="n">Plastic</td><td class="n">OS/3J</td><td class="w">—</td></tr>
+<tr><th scope="row">SUNLU</th><td class="n">PLA standard</td><td class="n">1 kg</td><td class="n">195</td><td class="n">75</td><td class="n">60</td><td class="n">124</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">SUNLU</th><td class="n">PLA+ Refillable</td><td class="n">1 kg</td><td class="n">195</td><td class="n">58</td><td class="n">50</td><td class="n">163</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Taulman</th><td class="n">Nylon/TGlase 1 lb</td><td class="n">1 lb</td><td class="n">127</td><td class="n">19</td><td class="n">70</td><td class="n">90</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">The Filament</th><td class="n">1 kg</td><td class="n">1 kg</td><td class="n">200</td><td class="n">~53</td><td class="n">68</td><td class="n">—</td><td class="n">Plastic</td><td class="n">3J</td><td class="w">—</td></tr>
+<tr><th scope="row">Tinmorry</th><td class="n">Plastic spool</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">54</td><td class="n">~67</td><td class="n">—</td><td class="n">Plastic</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Tinmorry</th><td class="n">Cardboard spool</td><td class="n">1 kg</td><td class="n">200</td><td class="n">55</td><td class="n">~65</td><td class="n">—</td><td class="n">Cardboard</td><td class="n">CM</td><td class="w">—</td></tr>
+<tr><th scope="row">Toksen3D</th><td class="n">PLA / PLA+ / PETG 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~52</td><td class="n">~65</td><td class="n">~350</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">Guangzhou Huadu; founded 2020; 200+ colors; OEM/ODM; US warehousing available; heavy spool ~350g; specialties: Starry Chameleon, Pearl Luminous, UV Light Variation, Glow-in-Dark</td></tr>
+<tr><th scope="row">Toksen3D</th><td class="n">250g mini spool</td><td class="n">250 g</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">“for Bambu Lab AMS Combo” — MF-confirmed AMS-compatible; 80m ±5m; ±0.03mm</td></tr>
+<tr><th scope="row">Toksen3D</th><td class="n">3 kg bulk</td><td class="n">3 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">~1000</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">bulk; spool weight ~1000g; dims not published</td></tr>
+<tr><th scope="row">Toksen3D</th><td class="n">5 kg bulk</td><td class="n">5 kg</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">~1300</td><td class="n">Plastic</td><td class="n">MF</td><td class="w">large bulk; spool ~1300g; OEM/ODM</td></tr>
+<tr><th scope="row">Ultimachine</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">203</td><td class="n">53</td><td class="n">71</td><td class="n">345</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+<tr><th scope="row">VO3D</th><td class="n">High Impact PLA 1 kg</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">—</td><td class="n">~65</td><td class="n">—</td><td class="n">Plastic</td><td class="n">EST</td><td class="w">made in USA; stocked by Printed Solid; likely white-label; spool dims TBD</td></tr>
+<tr><th scope="row">Voxel</th><td class="n">PETG+</td><td class="n">1 kg</td><td class="n">200</td><td class="n">54</td><td class="n">65</td><td class="n">214</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">XYZ Da Vinci</th><td class="n">Proprietary cart.</td><td class="n">600 g</td><td class="n">165</td><td class="n">50</td><td class="n">53</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">cartridge-style; will not fit standard holders</td></tr>
+<tr><th scope="row">XYZ Junior</th><td class="n">Proprietary cart.</td><td class="n">600 g</td><td class="n">170</td><td class="n">53</td><td class="n">55</td><td class="n">—</td><td class="n">Plastic</td><td class="n">ID</td><td class="w">cartridge-style; will not fit standard holders</td></tr>
+<tr><th scope="row">XZN</th><td class="n">PETG</td><td class="n">1 kg</td><td class="n">195</td><td class="n">56</td><td class="n">58</td><td class="n">135</td><td class="n">Plastic</td><td class="n">OS</td><td class="w">—</td></tr>
+<tr><th scope="row">Ziro</th><td class="n">PLA</td><td class="n">1 kg</td><td class="n">~200</td><td class="n">~54</td><td class="n">~65</td><td class="n">226</td><td class="n">Plastic</td><td class="n">TH</td><td class="w">—</td></tr>
+</tbody></table><div class="about">OD is the outside diameter and ID is the hub hole. ~ means an estimate. A dash means not published or not measured. Measure your spool before relying on a tight fit. Source codes: MF = Manufacturer; OS = OnlySpoolz.com, measured with calipers; TH = Thrinter / MatterHackers database; ID = iDig3Dprinting.co.uk; 3J = 3DJake AMS guide; MH = MatterHackers knowledge base; CM = Community measurement; EST = Estimate based on a typical spool, not confirmed; AM, PR = Not explained in the original list.</div></section>
+<section id="makers" hidden><table><thead><tr><th scope="col">Brand</th><th scope="col">Country</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><th scope="row">2PrintBeta</th><td class="n">Netherlands</td><td class="w">—</td></tr>
+<tr><th scope="row">3D FilaPrint</th><td class="n">UK</td><td class="w">—</td></tr>
+<tr><th scope="row">3D Fusion</th><td class="n">South Africa</td><td class="w">—</td></tr>
+<tr><th scope="row">3D Meta</th><td class="n">Australia</td><td class="w">—</td></tr>
+<tr><th scope="row">3D Printz</th><td class="n">UK</td><td class="w">—</td></tr>
+<tr><th scope="row">3D-Fuel</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">3D4Makers</th><td class="n">Netherlands</td><td class="w">PEEK/PEKK/PEI/PPSU; water-free</td></tr>
+<tr><th scope="row">3DJake</th><td class="n">Austria</td><td class="w">retail</td></tr>
+<tr><th scope="row">3Dplast</th><td class="n">Ukraine</td><td class="w">Vyshhorod</td></tr>
+<tr><th scope="row">3DQF</th><td class="n">UK</td><td class="w">70mm ID</td></tr>
+<tr><th scope="row">3DTomorrow</th><td class="n">UK</td><td class="w">—</td></tr>
+<tr><th scope="row">3DTrcek</th><td class="n">Slovenia</td><td class="w">—</td></tr>
+<tr><th scope="row">3DXTech</th><td class="n">USA</td><td class="w">ISO 9001:2015 cert 2025</td></tr>
+<tr><th scope="row">Accreate</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">add:north</th><td class="n">Sweden</td><td class="w">—</td></tr>
+<tr><th scope="row">Almighty Fila</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">Alpaplastic</th><td class="n">Italy</td><td class="w">—</td></tr>
+<tr><th scope="row">American Filament</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Amolen</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">AnkerMake</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Anycubic</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Ariane Plast</th><td class="n">France</td><td class="w">—</td></tr>
+<tr><th scope="row">Atomic</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Aurapol</th><td class="n">Czech Republic</td><td class="w">Znojmo</td></tr>
+<tr><th scope="row">Aurarum</th><td class="n">Australia</td><td class="w">32.1mm ID unusual</td></tr>
+<tr><th scope="row">AzureFilm</th><td class="n">Slovenia</td><td class="w">—</td></tr>
+<tr><th scope="row">Bambu Lab</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Bavaria</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">Bestfilament</th><td class="n">Russia</td><td class="w">70.5mm ID—widest 1kg hub</td></tr>
+<tr><th scope="row">Bilby3D</th><td class="n">Australia</td><td class="w">—</td></tr>
+<tr><th scope="row">BIQU</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Bolson Materials</th><td class="n">USA</td><td class="w">Brazil, Indiana; engineering ABS/ASA</td></tr>
+<tr><th scope="row">BOZE</th><td class="n">Ukraine</td><td class="w">—</td></tr>
+<tr><th scope="row">Braskem</th><td class="n">Brazil</td><td class="w">PP</td></tr>
+<tr><th scope="row">Canadian Filaments</th><td class="n">Canada</td><td class="w">—</td></tr>
+<tr><th scope="row">CC3D</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">CCF</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">CCTREE</th><td class="n">China</td><td class="w">195mm—AMS-incompat</td></tr>
+<tr><th scope="row">Cliever</th><td class="n">Brazil</td><td class="w">—</td></tr>
+<tr><th scope="row">CoLiDo (Print-Rite)</th><td class="n">China</td><td class="w">Hong Kong HQ; plant in Zhuhai</td></tr>
+<tr><th scope="row">colorFabb</th><td class="n">Netherlands</td><td class="w">Belfeld; PC/PS spools</td></tr>
+<tr><th scope="row">Copper 3D</th><td class="n">Chile</td><td class="w">—</td></tr>
+<tr><th scope="row">Creality</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">CREAMELT</th><td class="n">Switzerland</td><td class="w">TPU-R recycled ski boots</td></tr>
+<tr><th scope="row">Crofil 3D</th><td class="n">Croatia</td><td class="w">—</td></tr>
+<tr><th scope="row">DasFilament</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">DASplast</th><td class="n">Ukraine</td><td class="w">—</td></tr>
+<tr><th scope="row">Devil Design</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Dream Polymers</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">DrEmc</th><td class="n">Australia</td><td class="w">—</td></tr>
+<tr><th scope="row">Dremel DigiLab</th><td class="n">China</td><td class="w">mfr in CN</td></tr>
+<tr><th scope="row">DrPrintsAlot</th><td class="n">USA</td><td class="w">Michigan</td></tr>
+<tr><th scope="row">Duramic</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Elas</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">Elegoo</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Emrin</th><td class="n">South Africa</td><td class="w">Cape Town; spooless</td></tr>
+<tr><th scope="row">Ensina</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">Eolas Prints</th><td class="n">Spain</td><td class="w">—</td></tr>
+<tr><th scope="row">Eryone</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">eSUN</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">EUMAKERS</th><td class="n">Italy</td><td class="w">Sfregola/Rigenera</td></tr>
+<tr><th scope="row">Extrudr</th><td class="n">Austria</td><td class="w">—</td></tr>
+<tr><th scope="row">FDPlast</th><td class="n">Russia</td><td class="w">—</td></tr>
+<tr><th scope="row">Feel-Color</th><td class="n">Italy</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberforce</th><td class="n">Italy</td><td class="w">—</td></tr>
+<tr><th scope="row">Fiberlogy</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">FibReel/Rever</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamax</th><td class="n">Iran</td><td class="w">—</td></tr>
+<tr><th scope="row">Filament Factory</th><td class="n">South Africa</td><td class="w">—</td></tr>
+<tr><th scope="row">Filament PM</th><td class="n">Czech Republic</td><td class="w">—</td></tr>
+<tr><th scope="row">Filament Unger</th><td class="n">Germany</td><td class="w">southern DE</td></tr>
+<tr><th scope="row">Filamentarno!</th><td class="n">Russia</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentive</th><td class="n">UK</td><td class="w">Bradford</td></tr>
+<tr><th scope="row">FilamentOn</th><td class="n">Hungary</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamentree</th><td class="n">Slovakia</td><td class="w">—</td></tr>
+<tr><th scope="row">Filamix</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">Fillamentum</th><td class="n">Czech Republic</td><td class="w">Hulin</td></tr>
+<tr><th scope="row">FiloAlfa</th><td class="n">Italy</td><td class="w">MAIP—BioFlex medical TPE</td></tr>
+<tr><th scope="row">FilX</th><td class="n">South Africa</td><td class="w">Cape Town</td></tr>
+<tr><th scope="row">FlashForge</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">FormFutura</th><td class="n">Netherlands</td><td class="w">Nijmegen</td></tr>
+<tr><th scope="row">Forward AM</th><td class="n">Netherlands</td><td class="w">now Mass Additive Mfg GmbH under Stratasys; was BASF</td></tr>
+<tr><th scope="row">Francofil</th><td class="n">France</td><td class="w">—</td></tr>
+<tr><th scope="row">Fremover LLC</th><td class="n">USA</td><td class="w">Medley FL, PLA+/PLA/PETG</td></tr>
+<tr><th scope="row">GEEETECH</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Goedis</th><td class="n">Belgium</td><td class="w">—</td></tr>
+<tr><th scope="row">GreenGate3D</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Hi-Tech Plast</th><td class="n">Russia</td><td class="w">—</td></tr>
+<tr><th scope="row">IC3D</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">ICE Filaments</th><td class="n">Belgium</td><td class="w">—</td></tr>
+<tr><th scope="row">IEMAI</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">IIID MAX</th><td class="n">USA</td><td class="w">196.85mm OD—AMS-incompat</td></tr>
+<tr><th scope="row">Inkolor</th><td class="n">Switzerland</td><td class="w">CO2-neutral</td></tr>
+<tr><th scope="row">Inland</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Innofil3D</th><td class="n">Netherlands</td><td class="w">—</td></tr>
+<tr><th scope="row">iSANMATE</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Istanbul Filament</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">Jessie/Printed Solid</th><td class="n">USA</td><td class="w">Newark DE—Prusa Research</td></tr>
+<tr><th scope="row">Kingroon</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Kiwi 3D</th><td class="n">Australia</td><td class="w">—</td></tr>
+<tr><th scope="row">Kremen</th><td class="n">Russia</td><td class="w">—</td></tr>
+<tr><th scope="row">Lyten</th><td class="n">USA</td><td class="w">San Jose, graphene PA12</td></tr>
+<tr><th scope="row">Magic Filament</th><td class="n">Iran</td><td class="w">—</td></tr>
+<tr><th scope="row">MakerHero</th><td class="n">Australia</td><td class="w">—</td></tr>
+<tr><th scope="row">Makerment</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">MakeShaper</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Matter3D</th><td class="n">Canada</td><td class="w">—</td></tr>
+<tr><th scope="row">MatterHackers</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">McMaster3D</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">MexFilament</th><td class="n">Mexico</td><td class="w">—</td></tr>
+<tr><th scope="row">Microzey</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">Monofilament</th><td class="n">Ukraine</td><td class="w">Kyiv</td></tr>
+<tr><th scope="row">Nebula</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Nexeo</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">NinjaTek</th><td class="n">USA</td><td class="w">Lititz PA—Michelin</td></tr>
+<tr><th scope="row">Nobufil</th><td class="n">Austria</td><td class="w">recycled; Krems</td></tr>
+<tr><th scope="row">Noctuo</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Numakers</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">Otsuka Chemical Poticon</th><td class="n">Japan</td><td class="w">Osaka; TISMO PTF composite; NTL34M/B/NTL36/RT4 grades—RT4 has 266.8°C HDT</td></tr>
+<tr><th scope="row">OWL-Filament</th><td class="n">Germany</td><td class="w">200/52/80mm</td></tr>
+<tr><th scope="row">OzFDM</th><td class="n">Australia</td><td class="w">200/52/65mm</td></tr>
+<tr><th scope="row">Philament</th><td class="n">Hungary</td><td class="w">—</td></tr>
+<tr><th scope="row">Pivot AM</th><td class="n">USA</td><td class="w">Pella, Iowa; PC, PC-ABS, Ultem</td></tr>
+<tr><th scope="row">PLASIL</th><td class="n">Korea</td><td class="w">—</td></tr>
+<tr><th scope="row">PlaSpool</th><td class="n">Nigeria</td><td class="w">—</td></tr>
+<tr><th scope="row">Plast-Spaw</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Plexiwire</th><td class="n">Ukraine</td><td class="w">Kharkiv; 150mm OD 300g</td></tr>
+<tr><th scope="row">Pochatok</th><td class="n">Ukraine</td><td class="w">Kramatorsk</td></tr>
+<tr><th scope="row">Polar Filament</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Polymaker/PolyTerra</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Porima</th><td class="n">Turkey</td><td class="w">—</td></tr>
+<tr><th scope="row">PRILINE</th><td class="n">China</td><td class="w">200/56/72mm, MF-confirmed</td></tr>
+<tr><th scope="row">PrimaSelect</th><td class="n">Sweden</td><td class="w">—</td></tr>
+<tr><th scope="row">PrintaLot</th><td class="n">Argentina</td><td class="w">—</td></tr>
+<tr><th scope="row">PrintBed</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">Proto-pasta</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Prusament</th><td class="n">Czech Republic</td><td class="w">—</td></tr>
+<tr><th scope="row">purefil</th><td class="n">Switzerland</td><td class="w">—</td></tr>
+<tr><th scope="row">Push Plastic</th><td class="n">USA</td><td class="w">Springdale AR; CAGE 8CH52</td></tr>
+<tr><th scope="row">R3D</th><td class="n">Germany</td><td class="w">—</td></tr>
+<tr><th scope="row">RatRig</th><td class="n">Portugal</td><td class="w">PunkFil</td></tr>
+<tr><th scope="row">Re-Pet3D</th><td class="n">Czech Republic</td><td class="w">—</td></tr>
+<tr><th scope="row">REAL</th><td class="n">Netherlands</td><td class="w">—</td></tr>
+<tr><th scope="row">REC</th><td class="n">Russia</td><td class="w">—</td></tr>
+<tr><th scope="row">Recreus</th><td class="n">Spain</td><td class="w">—</td></tr>
+<tr><th scope="row">Recyclingfabrik</th><td class="n">Germany</td><td class="w">Braunschweig; recycled rPLA/rPETG; AMS-compatible MultiSpool ~150g</td></tr>
+<tr><th scope="row">Rosa3D</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">SA Filament</th><td class="n">South Africa</td><td class="w">Pretoria</td></tr>
+<tr><th scope="row">Sainsmart</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Sizan</th><td class="n">Iran</td><td class="w">—</td></tr>
+<tr><th scope="row">Solidspace</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">Sovol</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">Spectrum</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Spool3D</th><td class="n">Canada</td><td class="w">—</td></tr>
+<tr><th scope="row">Stronghero3D</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">SUNLU</th><td class="n">China</td><td class="w">+Jayo</td></tr>
+<tr><th scope="row">Swedament</th><td class="n">Sweden</td><td class="w">—</td></tr>
+<tr><th scope="row">SWISSFIL</th><td class="n">Switzerland</td><td class="w">—</td></tr>
+<tr><th scope="row">Tarfuse</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">The Filament</th><td class="n">Poland</td><td class="w">—</td></tr>
+<tr><th scope="row">Tinmorry</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">TM3D</th><td class="n">Netherlands</td><td class="w">in-house extrusion+own spools</td></tr>
+<tr><th scope="row">Toksen3D</th><td class="n">China</td><td class="w">Guangzhou, chameleon specialty, OEM/ODM</td></tr>
+<tr><th scope="row">TreeD</th><td class="n">Italy</td><td class="w">—</td></tr>
+<tr><th scope="row">Trimaker</th><td class="n">Argentina</td><td class="w">—</td></tr>
+<tr><th scope="row">TTYT3D</th><td class="n">China</td><td class="w">193mm OD—AMS-incompatible</td></tr>
+<tr><th scope="row">U3DF</th><td class="n">Ukraine</td><td class="w">Kyiv</td></tr>
+<tr><th scope="row">UltiMaker</th><td class="n">Netherlands</td><td class="w">—</td></tr>
+<tr><th scope="row">Verbatim</th><td class="n">Japan</td><td class="w">DISCONTINUED ~2020</td></tr>
+<tr><th scope="row">VO3D</th><td class="n">USA</td><td class="w">—</td></tr>
+<tr><th scope="row">Voxelabs</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">WASP</th><td class="n">Italy</td><td class="w">—</td></tr>
+<tr><th scope="row">WOL3D</th><td class="n">India</td><td class="w">—</td></tr>
+<tr><th scope="row">Ziro</th><td class="n">China</td><td class="w">—</td></tr>
+<tr><th scope="row">ZYLtech</th><td class="n">USA</td><td class="w">—</td></tr>
+</tbody></table></section>
+<section id="fits" hidden><table><thead><tr><th scope="col">System</th><th scope="col">OD mm</th><th scope="col">Width mm</th><th scope="col">Hub (ID) notes</th><th scope="col">Cardboard spools</th></tr></thead><tbody>
+<tr><th scope="row">Bambu Lab AMS</th><td class="n">197–202</td><td class="n">50–68</td><td class="w">No official ID limit; 53–58mm works best</td><td class="n">Adapter ring recommended</td></tr>
+<tr><th scope="row">Bambu Lab AMS Lite</th><td class="n">197–202</td><td class="n">40–68</td><td class="w">ID 53–58mm required (narrower range)</td><td class="n">Adapter ring recommended</td></tr>
+<tr><th scope="row">QIDI BOX</th><td class="n">195–202</td><td class="n">50–72</td><td class="w">~52–55mm est.; 195mm needs adapter</td><td class="n">Not supported</td></tr>
+<tr><th scope="row">Creality CFS (K1/K2)</th><td class="n">~200</td><td class="n">50–68</td><td class="w">~52–55mm</td><td class="n">Adapter recommended</td></tr>
+</tbody></table></section>
+</main>
+<script>
+const $ = s => document.querySelector(s), q = $('#q'), tabs = [...document.querySelectorAll('[data-tab]')];
+let tab = 'spools';
+function filter() {
+  const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = [...document.querySelectorAll('#' + tab + ' tbody tr')];
+  let shown = 0;
+  for (const r of rows) {
+    const text = r.textContent.toLowerCase();
+    r.hidden = !words.every(w => text.includes(w));
+    shown += !r.hidden;
+  }
+  $('#count').textContent = words.length ? shown + ' of ' + rows.length : '';
+}
+function open(name) {
+  tab = name;
+  for (const t of tabs) { t.setAttribute('aria-pressed', t.dataset.tab === name); $('#' + t.dataset.tab).hidden = t.dataset.tab !== name; }
+  $('main').scrollTo(0, 0);
+  filter();
+}
+for (const t of tabs) t.onclick = () => open(t.dataset.tab);
+q.oninput = () => { $('main').scrollTop = 0; filter(); };
+filter();
+</script>
+</body>
+</html>

@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pages: write
     concurrency:
       group: update-lists
       cancel-in-progress: false
@@ -36,5 +37,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md pdf
+          git add README.md index.html pdf
           git diff --cached --quiet || (git commit -m "Rebuild page and PDFs" && git push)
+      # Files saved by this workflow do not refresh the web page on their own.
+      - name: Refresh the web page
+        continue-on-error: true
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

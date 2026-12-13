@@ -1,4 +1,4 @@
-"""Check the lists, then rebuild README.md and the two PDFs from them.
+"""Check the lists, then rebuild README.md, the web page and the two PDFs from them.
 
     python scripts/build.py          rebuild everything
     python scripts/build.py --check  only check the lists
@@ -17,6 +17,8 @@ SOURCES = [
     ("CM", "Community measurement"),
     ("EST", "Estimate based on a typical spool, not confirmed"), ("AM, PR", "Not explained in the original list"),
 ]
+REPO = "https://github.com/Sib6019/Filament-Spool-Data"
+SITE = "https://sib6019.github.io/Filament-Spool-Data/"
 SPOOL_HEAD = ["Brand", "Product", "Filament", "OD mm", "ID mm", "Width mm", "Empty g", "Spool", "Source"]
 SPOOL_KEYS = ["brand", "product", "filament_weight", "od_mm", "id_mm", "width_mm", "empty_g", "spool_material", "source"]
 FIT_HEAD = ["System", "OD mm", "Width mm", "Hub (ID) notes", "Cardboard spools"]
@@ -44,14 +46,57 @@ def md_table(head, rows):
     return "\n".join(lines)
 
 
+def spools_by_letter(data):
+    """The spool table in A to Z pieces, because GitHub cannot keep a table heading in view."""
+    groups = {}
+    for s in data["spools"]:
+        first = s["brand"][0].upper()
+        groups.setdefault(first if "A" <= first <= "Z" else "0-9", []).append([s[k] for k in SPOOL_KEYS])
+    jump = " · ".join(f"[{g}](#spools-{g.lower()})" for g in groups)
+    return jump + "\n\n" + "\n\n".join(
+        f"### Spools {g}\n\n{md_table(SPOOL_HEAD, rows)}" for g, rows in groups.items())
+
+
+def web_page(data, updated):
+    esc = lambda text: html.escape(text or "—")
+
+    def table(heads, rows, wide=()):
+        kind = lambda i: "w" if heads[i] in wide else "n"
+        head = "".join(f'<th scope="col">{esc(h)}</th>' for h in heads)
+        body = "\n".join(
+            f'<tr><th scope="row">{esc(r[0])}</th>'
+            + "".join(f'<td class="{kind(i)}">{esc(c)}</td>' for i, c in enumerate(r[1:], 1)) + "</tr>" for r in rows)
+        return f"<table><thead><tr>{head}</tr></thead><tbody>\n{body}\n</tbody></table>"
+
+    parts = {
+        "SUMMARY": f"{len(data['manufacturers'])} brands · {len(data['countries'])} countries · "
+                   f"{len(data['spools'])} spool sizes · updated {updated}",
+        "REPO": REPO,
+        "SPOOLS": table(SPOOL_HEAD + ["Notes"], [[s[k] for k in SPOOL_KEYS + ["notes"]] for s in data["spools"]], ["Notes"]),
+        "MAKERS": table(["Brand", "Country", "Notes"],
+                        [[m["brand"], m["country"], m["notes"]] for m in data["manufacturers"]], ["Notes"]),
+        "FITS": table(FIT_HEAD, [list(r.values()) for r in data["fit_limits"]], ["Hub (ID) notes"]),
+        "ABOUT": "OD is the outside diameter and ID is the hub hole. ~ means an estimate. A dash means not published or not "
+                 "measured. Measure your spool before relying on a tight fit. Source codes: "
+                 + esc("; ".join(f"{k} = {v}" for k, v in SOURCES)) + ".",
+    }
+    page = (ROOT / "scripts" / "page.html").read_text(encoding="utf-8")
+    return re.sub(r"__([A-Z]+)__", lambda m: parts[m[1]], page)
+
+
 def readme(data, updated):
     makers = [[c["country"], str(n), ", ".join(m["brand"] for m in brands), c["facts"]]
               for c, brands, n in by_country(data)]
+    # Repeat the headings every few countries, because GitHub cannot keep them in view.
+    maker_tables = "\n\n".join(md_table(["Country", "Known", "Brands listed", "Notes"], makers[i:i + 6])
+                               for i in range(0, len(makers), 6))
     return f"""# Filament Reference
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
 **{len(data['manufacturers'])} brands · {len(data['countries'])} countries · {len(data['spools'])} spool sizes · updated {updated}**
+
+**Easiest to read:** [open the web page]({SITE}). The headings stay in view as you scroll, and you can search.
 
 **Download:** [Manufacturers (PDF)](pdf/filament-manufacturers.pdf) · [Spool sizes (PDF)](pdf/filament-spool-sizes.pdf) · [Spreadsheet files](data)
 
@@ -69,13 +114,13 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 "Known" is an estimate of how many brands each country has. Not all of them are named here.
 
-{md_table(["Country", "Known", "Brands listed", "Notes"], makers)}
+{maker_tables}
 
 ## Spool sizes
 
 OD is the outside diameter. ID is the hub hole. Notes for each spool are in the PDF and the spreadsheet file.
 
-{md_table(SPOOL_HEAD, [[s[k] for k in SPOOL_KEYS] for s in data['spools']])}
+{spools_by_letter(data)}
 
 ## About the numbers
 
@@ -84,7 +129,7 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 - Prices and company details in the notes were gathered in 2026 and may be out of date.
 - Source codes: {"; ".join(f"**{k}** {v}" for k, v in SOURCES)}.
 
-This page and the PDFs are rebuilt from the files in [data](data). Edit those, not this page.
+This page, the web page and the PDFs are rebuilt from the files in [data](data). Edit those, not this page.
 """
 
 
@@ -164,6 +209,7 @@ def build(root=ROOT):
     today = date.today()
     updated = f"{today:%B} {today.day}, {today.year}"
     (root / "README.md").write_text(readme(data, updated), encoding="utf-8", newline="\n")
+    (root / "index.html").write_text(web_page(data, updated), encoding="utf-8", newline="\n")
     pdfs(data, updated, root)
 
 
