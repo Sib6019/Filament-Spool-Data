@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**175 brands · 34 countries · 206 spool sizes · updated December 13, 2026**
+**209 brands · 36 countries · 206 spool sizes · updated December 13, 2026**
 
 **Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
 
@@ -35,12 +35,12 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 ## Manufacturers
 
-"Known" is an estimate of how many brands each country has. Not all of them are named here.
+"Known" is an estimate of how many brands each country has. Not all of them are named here. Country is where the brand is based. The filament itself may be made somewhere else.
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
-| China | 60 | Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, GEEETECH, IEMAI, iSANMATE, Kingroon, Polymaker/PolyTerra, PRILINE, Sainsmart, Sovol, Stronghero3D, SUNLU, Tinmorry, Toksen3D, TTYT3D, Voxelabs, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
-| USA | 57 | 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, GreenGate3D, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MakeShaper, MatterHackers, McMaster3D, NinjaTek, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, VO3D, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
+| China | 60 | Alfawise, Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, FusRock, GEEETECH, Honeycomb Drone, IEMAI, Inslogic, iSANMATE, Jayo, Kingroon, LDO Motors, MIKA3D / BUD3D, OVV3D, Polymaker/PolyTerra, PRILINE, QIDI, Reprapper / Octave, Sainsmart, Sovol, Stronghero3D, SUNLU, Tiertime (PP3DP), Tinmorry, Toksen3D, TTYT3D, Voxelabs, XZN, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
+| USA | 57 | 3D Solutech, 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, Gizmo Dorks, GreenGate3D, Hatchbox, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MadeSolid, MakerBot, MakeShaper, MatterHackers, McMaster-Carr, McMaster3D, Monoprice, NinjaTek, Overture, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, Taulman3D, UltiMachine, VO3D, Voxel PLA, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
 | Germany | 9 | Bavaria, DasFilament, Ensina, Filament Unger, Nexeo, OWL-Filament, PrintBed, R3D, Recyclingfabrik | OWL&#58; widest std DE spool. Recyclingfabrik&#58; accepts waste for credits. |
 | Netherlands | 9 | 2PrintBeta, 3D4Makers, colorFabb, FormFutura, Forward AM, Innofil3D, REAL, TM3D, UltiMaker | Forward AM&#58; BASF filed insolvency Nov 2024; acquired by Stratasys May 2025. |
 | Poland | 9 | Devil Design, Fiberlogy, Nebula, Noctuo, Plast-Spaw, Rosa3D, Spectrum, Tarfuse, The Filament | Top EU mfr hub. Fillamentum is Czech; Polymaker is Chinese — both corrected out. |
@@ -51,14 +51,14 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 | India | 7 | Accreate, Almighty Fila, Dream Polymers, FibReel/Rever, Numakers, Solidspace, WOL3D | No Indian brand publishes official spool mm specs. |
 | Italy | 7 | Alpaplastic, EUMAKERS, Feel-Color, Fiberforce, FiloAlfa, TreeD, WASP | EUMAKERS solar-powered, upcyclable spool. FiloAlfa&#58; BioFlex medical. |
 | Turkey | 7 | CCF, Elas, Filamix, Istanbul Filament, Makerment, Microzey, Porima | Porima is Turkey’s largest brand. |
+| UK | 7 | 3D FilaPrint, 3D Printz, 3DQF, 3DTomorrow, Filamentive, iDig3Dprinting, Robox (CEL) | 3DQF&#58; widest documented UK spool. |
 | Ukraine | 7 | 3Dplast, BOZE, DASplast, Monofilament, Plexiwire, Pochatok, U3DF | War-driven surge. Druk Army&#58; 11,000 printers, 277 tons/yr. |
 | Russia | 6 | Bestfilament, FDPlast, Filamentarno!, Hi-Tech Plast, Kremen, REC | Bestfilament&#58; widest 1kg hub bore. Market isolated since 2022. |
-| Czech Republic | 5 | Aurapol, Filament PM, Fillamentum, Prusament, Re-Pet3D | Fillamentum NOT Polish; Aurapol NOT Slovak; Re-Pet3D NOT Dutch. |
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
+| Czech Republic | 5 | Aurapol, Filament PM, Fillamentum, Prusament, Re-Pet3D | Fillamentum NOT Polish; Aurapol NOT Slovak; Re-Pet3D NOT Dutch. |
 | South Africa | 5 | 3D Fusion, Emrin, Filament Factory, FilX, SA Filament | &#35;1 Africa. Emrin&#58; spooless option. |
-| UK | 5 | 3D FilaPrint, 3D Printz, 3DQF, 3DTomorrow, Filamentive | 3DQF&#58; widest documented UK spool. |
 | Switzerland | 4 | CREAMELT, Inkolor, purefil, SWISSFIL | SWISSFIL&#58; cardboard w/ water-soluble glue. |
 | Austria | 3 | 3DJake, Extrudr, Nobufil | Nobufil&#58; 100% recycled industrial waste. |
 | Canada | 3 | Canadian Filaments, Matter3D, Spool3D | All standard &#126;200mm OD. |
@@ -66,28 +66,34 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
+| Spain | 3 | bq, Eolas Prints, Recreus | Recreus&#58; invented flexible FDM (FilaFlex 2012). |
 | Sweden | 3 | add&#58;north, PrimaSelect, Swedament | add&#58;north 200mm OD, 41-67mm W. |
 | Argentina | 2 | PrintaLot, Trimaker | PrintaLot&#58; S. America’s largest brand. |
 | Belgium | 2 | Goedis, ICE Filaments | ICE Filaments is Belgian. |
 | Brazil | 2 | Braskem, Cliever | Braskem acquired Taulman3D 2023. |
 | France | 2 | Ariane Plast, Francofil | KIMYA (Armor Group) DEFUNCT Nov 2024. |
-| Hungary | 2 | FilamentOn, Philament | Philament&#58; engineering PLA to 140°C. |
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
+| Hungary | 2 | FilamentOn, Philament | Philament&#58; engineering PLA to 140°C. |
 | Japan | 2 | Otsuka Chemical Poticon, Verbatim | Otsuka&#58; active JP mfr; PEEK/PEI-class heat resistance on RT4. |
 | Slovenia | 2 | 3DTrcek, AzureFilm | AzureFilm&#58; AMS-compatible. |
-| Spain | 2 | Eolas Prints, Recreus | Recreus&#58; invented flexible FDM (FilaFlex 2012). |
 | Chile | 1 | Copper 3D | Antimicrobial copper-infused. |
 | Croatia | 1 | Crofil 3D | First HR filament brand. |
-| Korea | 1 | PLASIL | PLASIL 3kg&#58; 300/32/160mm. |
+| Denmark | 1 | 3DE (3D Eksperten) | — |
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
+| Korea | 1 | PLASIL | PLASIL 3kg&#58; 300/32/160mm. |
 | Mexico | 1 | MexFilament | Small domestic market. |
 | Nigeria | 1 | PlaSpool | Africa’s first Nigerian-made brand. |
 | Portugal | 1 | RatRig | 100% recycled EU plastics. |
 | Slovakia | 1 | Filamentree | Aurapol corrected to CZ. |
+| Taiwan | 1 | XYZprinting | XYZprinting left the 3D printer business in 2023. |
+
+| Country | Known | Brands listed | Notes |
+|---|---|---|---|
+| Not confirmed | 6 | 3D Supply Source, 3DGenius / Dikale 3D, Filamex, Funflag, Invent-a-Part, JustPLA | Country not found yet. If you know one, please suggest a correction. |
 
 ## Spool sizes
 

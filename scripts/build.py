@@ -19,6 +19,8 @@ SOURCES = [
 ]
 REPO = "https://github.com/Sib6019/Filament-Spool-Data"
 SITE = "https://sib6019.github.io/Filament-Spool-Data/"
+UNKNOWN = "Not confirmed"
+BASED = "Country is where the brand is based. The filament itself may be made somewhere else."
 SPOOL_HEAD = ["Brand", "Product", "Filament", "OD mm", "ID mm", "Width mm", "Empty g", "Spool", "Source"]
 SPOOL_KEYS = ["brand", "product", "filament_weight", "od_mm", "id_mm", "width_mm", "empty_g", "spool_material", "source"]
 FIT_HEAD = ["System", "OD mm", "Width mm", "Hub (ID) notes", "Cardboard spools"]
@@ -31,7 +33,11 @@ def by_country(data):
     for c in data["countries"]:
         brands = [m for m in data["manufacturers"] if m["country"] == c["country"]]
         out.append((c, brands, max(int(c["estimated_brands"] or 0), len(brands))))
-    return sorted(out, key=lambda x: (-x[2], x[0]["country"]))
+    return sorted(out, key=lambda x: (x[0]["country"] == UNKNOWN, -x[2], x[0]["country"]))
+
+
+def country_count(data):
+    return sum(c["country"] != UNKNOWN for c in data["countries"])
 
 
 def md(text):
@@ -69,12 +75,13 @@ def web_page(data, updated):
         return f"<table><thead><tr>{head}</tr></thead><tbody>\n{body}\n</tbody></table>"
 
     parts = {
-        "SUMMARY": f"{len(data['manufacturers'])} brands · {len(data['countries'])} countries · "
+        "SUMMARY": f"{len(data['manufacturers'])} brands · {country_count(data)} countries · "
                    f"{len(data['spools'])} spool sizes · updated {updated}",
         "REPO": REPO,
         "SPOOLS": table(SPOOL_HEAD + ["Notes"], [[s[k] for k in SPOOL_KEYS + ["notes"]] for s in data["spools"]], ["Notes"]),
         "MAKERS": table(["Brand", "Country", "Notes"],
-                        [[m["brand"], m["country"], m["notes"]] for m in data["manufacturers"]], ["Notes"]),
+                        [[m["brand"], m["country"], m["notes"]] for m in data["manufacturers"]], ["Notes"])
+                  + f'<div class="about">{BASED}</div>',
         "FITS": table(FIT_HEAD, [list(r.values()) for r in data["fit_limits"]], ["Hub (ID) notes"]),
         "ABOUT": "OD is the outside diameter and ID is the hub hole. ~ means an estimate. A dash means not published or not "
                  "measured. Measure your spool before relying on a tight fit. Source codes: "
@@ -94,7 +101,7 @@ def readme(data, updated):
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**{len(data['manufacturers'])} brands · {len(data['countries'])} countries · {len(data['spools'])} spool sizes · updated {updated}**
+**{len(data['manufacturers'])} brands · {country_count(data)} countries · {len(data['spools'])} spool sizes · updated {updated}**
 
 **Easiest to read:** [open the web page]({SITE}). The headings stay in view as you scroll, and you can search.
 
@@ -112,7 +119,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 ## Manufacturers
 
-"Known" is an estimate of how many brands each country has. Not all of them are named here.
+"Known" is an estimate of how many brands each country has. Not all of them are named here. {BASED}
 
 {maker_tables}
 
@@ -182,6 +189,7 @@ def pdfs(data, updated, root):
     (root / "pdf").mkdir(exist_ok=True)
     grouped = by_country(data)
     make("filament-manufacturers.pdf", "3D Printer Filament Manufacturers", [
+        para(BASED),
         Paragraph("By country", h2),
         table(["Country", "Code", "Known", "Brands listed", "Notes"],
               [[c["country"], c["iso"], str(n), ", ".join(m["brand"] for m in b), c["facts"]] for c, b, n in grouped],

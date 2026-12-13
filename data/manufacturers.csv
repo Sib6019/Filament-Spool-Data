@@ -4,8 +4,12 @@ brand,country,notes
 3D Fusion,South Africa,
 3D Meta,Australia,
 3D Printz,UK,
+3D Solutech,USA,Seattle WA; where the filament is made is not confirmed
+3D Supply Source,Not confirmed,
 3D-Fuel,USA,
 3D4Makers,Netherlands,PEEK/PEKK/PEI/PPSU; water-free
+3DE (3D Eksperten),Denmark,house brand of the shop 3D Eksperten
+3DGenius / Dikale 3D,Not confirmed,
 3DJake,Austria,retail
 3Dplast,Ukraine,Vyshhorod
 3DQF,UK,70mm ID
@@ -14,6 +18,7 @@ brand,country,notes
 3DXTech,USA,ISO 9001:2015 cert 2025
 Accreate,India,
 add:north,Sweden,
+Alfawise,China,house brand of GearBest
 Almighty Fila,India,
 Alpaplastic,Italy,
 American Filament,USA,
@@ -32,6 +37,7 @@ Bilby3D,Australia,
 BIQU,China,
 Bolson Materials,USA,"Brazil, Indiana; engineering ABS/ASA"
 BOZE,Ukraine,
+bq,Spain,Madrid; also made 3D printers
 Braskem,Brazil,PP
 Canadian Filaments,Canada,
 CC3D,China,
@@ -74,6 +80,7 @@ Filamentarno!,Russia,
 Filamentive,UK,Bradford
 FilamentOn,Hungary,
 Filamentree,Slovakia,
+Filamex,Not confirmed,a Filamex 3D in Istanbul makes filament machines; not confirmed as the same company
 Filamix,Turkey,
 Fillamentum,Czech Republic,Hulin
 FiloAlfa,Italy,MAIP—BioFlex medical TPE
@@ -83,34 +90,50 @@ FormFutura,Netherlands,Nijmegen
 Forward AM,Netherlands,now Mass Additive Mfg GmbH under Stratasys; was BASF
 Francofil,France,
 Fremover LLC,USA,"Medley FL, PLA+/PLA/PETG"
+Funflag,Not confirmed,
+FusRock,China,Suzhou
 GEEETECH,China,
+Gizmo Dorks,USA,Temple City CA
 Goedis,Belgium,
 GreenGate3D,USA,
+Hatchbox,USA,California company; filament has mostly been made in China
 Hi-Tech Plast,Russia,
+Honeycomb Drone,China,a store listing names Winbo (Guangzhou) as the maker
 IC3D,USA,
 ICE Filaments,Belgium,
+iDig3Dprinting,UK,Gloucestershire; retailer with its own brand
 IEMAI,China,
 IIID MAX,USA,196.85mm OD—AMS-incompat
 Inkolor,Switzerland,CO2-neutral
 Inland,USA,
 Innofil3D,Netherlands,
+Inslogic,China,also described as Hong Kong based
+Invent-a-Part,Not confirmed,
 iSANMATE,China,
 Istanbul Filament,Turkey,
+Jayo,China,sister brand of SUNLU
 Jessie/Printed Solid,USA,Newark DE—Prusa Research
+JustPLA,Not confirmed,
 Kingroon,China,
 Kiwi 3D,Australia,
 Kremen,Russia,
+LDO Motors,China,mainly a motor maker
 Lyten,USA,"San Jose, graphene PA12"
+MadeSolid,USA,Emeryville / Oakland CA
 Magic Filament,Iran,
+MakerBot,USA,Brooklyn NY; merged into UltiMaker in 2022
 MakerHero,Australia,
 Makerment,Turkey,
 MakeShaper,USA,
 Matter3D,Canada,
 MatterHackers,USA,
+McMaster-Carr,USA,"distributor, not a filament maker"
 McMaster3D,USA,
 MexFilament,Mexico,
 Microzey,Turkey,
+MIKA3D / BUD3D,China,MIKA3D trademark is held by a Ningbo company
 Monofilament,Ukraine,Kyiv
+Monoprice,USA,Rancho Cucamonga CA; retailer with its own brand
 Nebula,Poland,
 Nexeo,Germany,
 NinjaTek,USA,Lititz PA—Michelin
@@ -118,6 +141,8 @@ Nobufil,Austria,recycled; Krems
 Noctuo,Poland,
 Numakers,India,
 Otsuka Chemical Poticon,Japan,Osaka; TISMO PTF composite; NTL34M/B/NTL36/RT4 grades—RT4 has 266.8°C HDT
+Overture,USA,Houston TX area; where the filament is made is not confirmed
+OVV3D,China,trademark is held by a Shenzhen company
 OWL-Filament,Germany,200/52/80mm
 OzFDM,Australia,200/52/65mm
 Philament,Hungary,
@@ -138,6 +163,7 @@ Proto-pasta,USA,
 Prusament,Czech Republic,
 purefil,Switzerland,
 Push Plastic,USA,Springdale AR; CAGE 8CH52
+QIDI,China,"Ruian, Zhejiang; also makes 3D printers"
 R3D,Germany,
 RatRig,Portugal,PunkFil
 Re-Pet3D,Czech Republic,
@@ -145,6 +171,8 @@ REAL,Netherlands,
 REC,Russia,
 Recreus,Spain,
 Recyclingfabrik,Germany,Braunschweig; recycled rPLA/rPETG; AMS-compatible MultiSpool ~150g
+Reprapper / Octave,China,"Repraper Tech, Hong Kong; link to Octave not confirmed"
+Robox (CEL),UK,printer maker; SmartReel spools
 Rosa3D,Poland,
 SA Filament,South Africa,Pretoria
 Sainsmart,China,
@@ -158,7 +186,9 @@ SUNLU,China,+Jayo
 Swedament,Sweden,
 SWISSFIL,Switzerland,
 Tarfuse,Poland,
+Taulman3D,USA,bought by Braskem in January 2023
 The Filament,Poland,
+Tiertime (PP3DP),China,Beijing; UP 3D printers
 Tinmorry,China,
 TM3D,Netherlands,in-house extrusion+own spools
 Toksen3D,China,"Guangzhou, chameleon specialty, OEM/ODM"
@@ -166,11 +196,15 @@ TreeD,Italy,
 Trimaker,Argentina,
 TTYT3D,China,193mm OD—AMS-incompatible
 U3DF,Ukraine,Kyiv
+UltiMachine,USA,South Pittsburg TN
 UltiMaker,Netherlands,
 Verbatim,Japan,DISCONTINUED ~2020
 VO3D,USA,
+Voxel PLA,USA,Southern California; where the filament is made is not confirmed
 Voxelabs,China,
 WASP,Italy,
 WOL3D,India,
+XYZprinting,Taiwan,da Vinci printers; left the 3D printer business in 2023
+XZN,China,
 Ziro,China,
 ZYLtech,USA,
