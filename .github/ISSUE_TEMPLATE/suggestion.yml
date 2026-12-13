@@ -5,7 +5,10 @@ labels: [suggestion]
 body:
   - type: markdown
     attributes:
-      value: Fill in what you know and leave the rest blank. This form is public, so please leave out personal details.
+      value: |
+        Fill in what you know and leave the rest blank. This form is public, so please leave out personal details.
+
+        **Please include a website link for every new brand, new size or correction.** It is used to check the information before it is approved.
   - type: dropdown
     id: kind
     attributes:
@@ -21,6 +24,14 @@ body:
     attributes:
       label: Brand
       description: For a correction or a new size, spell it the way the list does.
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Website link for verification
+      description: A page that shows this information, such as the maker's website or a product page. If you measured it yourself and have no link, write "measured" and add a photo at the bottom.
+      placeholder: https://
     validations:
       required: true
   - type: input
@@ -87,5 +98,5 @@ body:
   - type: textarea
     id: proof
     attributes:
-      label: Link or photo
-      description: Anything that helps check it.
+      label: Photo or extra details
+      description: More links, a photo of the spool or label, or anything else that helps check it.

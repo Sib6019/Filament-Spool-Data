@@ -8,7 +8,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 **Download:** [Manufacturers (PDF)](pdf/filament-manufacturers.pdf) · [Spool sizes (PDF)](pdf/filament-spool-sizes.pdf) · [Spreadsheet files](data)
 
-**Missing or wrong?** [Suggest a change](../../issues/new?template=suggestion.yml). You need a free GitHub account. Nothing changes until it is approved.
+**Missing or wrong?** [Suggest a change](../../issues/new?template=suggestion.yml). You need a free GitHub account. Please include a website link so the information can be checked. Nothing changes until it is approved.
 
 **Jump to:** [What fits](#what-fits) · [Manufacturers](#manufacturers) · [Spool sizes](#spool-sizes) · [About the numbers](#about-the-numbers)
 
