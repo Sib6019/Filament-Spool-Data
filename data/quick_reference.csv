@@ -1,0 +1,10 @@
+category,od,id,notes
+1 kg standard (most brands),194–204 mm,50–58 mm,~200 mm OD / ~52–55 mm ID is de facto standard
+1 kg outliers (large hub),195–202 mm,60–75 mm,"Kingroon, Stronghero, Sunlu, OVV3D, Anycubic — need hub adapter"
+1 kg outliers (small/odd OD),127–180 mm,19–57 mm,"Taulman, JustPLA, bq, Sainsmart — non-standard; check before buying"
+250 g / mini spools,130–150 mm,38–63 mm,All need AMS adapter; OD too small for any AMS system
+Proprietary spools,165–203 mm,25–54 mm,"Robox (25mm ID!), XYZ Da Vinci/Junior — not interchangeable"
+2–3 kg large spools,250–300 mm,50–55 mm,Exceed all AMS limits; external roller holder required
+4.5–8.5 kg XL spools,350–355 mm,36–52 mm,"Spectrum, Filamentive — industrial use; hub narrows to 36mm"
+Bambu Lab AMS tolerance,197–202 mm,50–68mm wide,Strict OD band; cardboard needs adapter ring
+QIDI BOX tolerance,195–202 mm,50–72mm wide,195 mm needs spool adapter; plastic spools only

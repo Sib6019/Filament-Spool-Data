@@ -1,0 +1,35 @@
+country,iso,estimated_brands,facts
+China,CN,60,"Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline: MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D: US-warehoused stock now avail. CoLiDo: brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN)."
+USA,US,57,"57 documented brands — world’s largest domestic count. Michigan #1 state. Push Plastic: CAGE 8CH52. Jessie: fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover: Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs."
+Poland,PL,9,Top EU mfr hub. Fillamentum is Czech; Polymaker is Chinese — both corrected out.
+Germany,DE,9,OWL: widest std DE spool. Recyclingfabrik: accepts waste for credits.
+Netherlands,NL,9,Forward AM: BASF filed insolvency Nov 2024; acquired by Stratasys May 2025.
+Turkey,TR,7,Porima is Turkey’s largest brand.
+Italy,IT,7,"EUMAKERS solar-powered, upcyclable spool. FiloAlfa: BioFlex medical."
+Australia,AU,7,OzFDM best-documented AU brand.
+Ukraine,UA,7,"War-driven surge. Druk Army: 11,000 printers, 277 tons/yr."
+India,IN,7,No Indian brand publishes official spool mm specs.
+Russia,RU,6,Bestfilament: widest 1kg hub bore. Market isolated since 2022.
+Czech Republic,CZ,5,Fillamentum NOT Polish; Aurapol NOT Slovak; Re-Pet3D NOT Dutch.
+UK,GB,5,3DQF: widest documented UK spool.
+South Africa,ZA,5,#1 Africa. Emrin: spooless option.
+Switzerland,CH,4,SWISSFIL: cardboard w/ water-soluble glue.
+France,FR,2,KIMYA (Armor Group) DEFUNCT Nov 2024.
+Austria,AT,3,Nobufil: 100% recycled industrial waste.
+Canada,CA,3,All standard ~200mm OD.
+Sweden,SE,3,"add:north 200mm OD, 41-67mm W."
+Iran,IR,3,Sanctions-driven self-sufficiency since ~2015.
+Japan,JP,2,Otsuka: active JP mfr; PEEK/PEI-class heat resistance on RT4.
+Brazil,BR,2,Braskem acquired Taulman3D 2023.
+Argentina,AR,2,PrintaLot: S. America’s largest brand.
+Slovenia,SI,2,AzureFilm: AMS-compatible.
+Belgium,BE,2,ICE Filaments is Belgian.
+Spain,ES,2,Recreus: invented flexible FDM (FilaFlex 2012).
+Hungary,HU,2,Philament: engineering PLA to 140°C.
+Slovakia,SK,1,Aurapol corrected to CZ.
+Korea,KR,1,PLASIL 3kg: 300/32/160mm.
+Croatia,HR,1,First HR filament brand.
+Portugal,PT,1,100% recycled EU plastics.
+Chile,CL,1,Antimicrobial copper-infused.
+Mexico,MX,1,Small domestic market.
+Nigeria,NG,1,Africa’s first Nigerian-made brand.

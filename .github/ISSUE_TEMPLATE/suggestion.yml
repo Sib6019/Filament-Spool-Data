@@ -1,0 +1,91 @@
+name: Add or correct a brand
+description: Suggest a filament brand or spool size, or fix one that is wrong
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: Fill in what you know and leave the rest blank. This form is public, so please leave out personal details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is this?
+      options:
+        - Add a new brand
+        - Add a spool size
+        - Correct something already listed
+    validations:
+      required: true
+  - type: input
+    id: brand
+    attributes:
+      label: Brand
+      description: For a correction or a new size, spell it the way the list does.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: Needed for a new brand. Use the name in the list, such as China, USA or UK.
+  - type: input
+    id: about
+    attributes:
+      label: About the brand
+      description: City, parent company, or what they are known for.
+  - type: input
+    id: product
+    attributes:
+      label: Filament or spool type
+      description: Needed for spool sizes.
+      placeholder: PLA 1 kg
+  - type: input
+    id: weight
+    attributes:
+      label: Filament weight
+      placeholder: 1 kg
+  - type: input
+    id: od
+    attributes:
+      label: Outside diameter (mm)
+      description: Needed for spool sizes. Put ~ in front if it is an estimate.
+      placeholder: "200"
+  - type: input
+    id: hub
+    attributes:
+      label: Hub hole diameter (mm)
+      placeholder: "55"
+  - type: input
+    id: width
+    attributes:
+      label: Width (mm)
+      placeholder: "65"
+  - type: input
+    id: empty
+    attributes:
+      label: Empty spool weight (g)
+      placeholder: "160"
+  - type: input
+    id: material
+    attributes:
+      label: Spool material
+      placeholder: Plastic or Cardboard
+  - type: input
+    id: spoolnotes
+    attributes:
+      label: Spool notes
+  - type: dropdown
+    id: source
+    attributes:
+      label: Where is this from?
+      options:
+        - I measured it
+        - Manufacturer's website or packaging
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Link or photo
+      description: Anything that helps check it.

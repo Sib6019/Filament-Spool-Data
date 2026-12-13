@@ -1,0 +1,48 @@
+# When the owner adds the "approved" label, the suggestion goes into the lists.
+name: Apply approved suggestion
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: read
+jobs:
+  apply:
+    if: github.event.label.name == 'approved' && github.actor == github.repository_owner
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+    concurrency:
+      group: update-lists
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - name: Update the lists
+        id: apply
+        run: python scripts/apply_suggestion.py "$RUNNER_TEMP/reply.md"
+      - name: Rebuild and save
+        run: |
+          python scripts/build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md pdf
+          git diff --cached --quiet || (git commit -m "Apply suggestion #$NUMBER" && git push)
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue close "$NUMBER"
+      - name: Explain what went wrong
+        if: failure()
+        run: |
+          if [ "${{ steps.apply.outcome }}" != "failure" ] || [ ! -f "$RUNNER_TEMP/reply.md" ]; then
+            echo "Something went wrong while updating the lists. The Actions tab has the details." > "$RUNNER_TEMP/reply.md"
+          fi
+          gh issue comment "$NUMBER" --body-file "$RUNNER_TEMP/reply.md"
+          gh issue edit "$NUMBER" --remove-label approved
