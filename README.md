@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**176 brands · 34 countries · 207 spool sizes · updated December 13, 2026**
+**175 brands · 34 countries · 206 spool sizes · updated December 13, 2026**
 
 **Download:** [Manufacturers (PDF)](pdf/filament-manufacturers.pdf) · [Spool sizes (PDF)](pdf/filament-spool-sizes.pdf) · [Spreadsheet files](data)
 
@@ -38,7 +38,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
 | China | 60 | Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, GEEETECH, IEMAI, iSANMATE, Kingroon, Polymaker/PolyTerra, PRILINE, Sainsmart, Sovol, Stronghero3D, SUNLU, Tinmorry, Toksen3D, TTYT3D, Voxelabs, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
-| USA | 57 | 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, GreenGate3D, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MakeShaper, MatterHackers, McMaster3D, NinjaTek, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, VO3D, ZYLtech, ZZ Test Brand | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
+| USA | 57 | 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, GreenGate3D, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MakeShaper, MatterHackers, McMaster3D, NinjaTek, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, VO3D, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
 | Germany | 9 | Bavaria, DasFilament, Ensina, Filament Unger, Nexeo, OWL-Filament, PrintBed, R3D, Recyclingfabrik | OWL&#58; widest std DE spool. Recyclingfabrik&#58; accepts waste for credits. |
 | Netherlands | 9 | 2PrintBeta, 3D4Makers, colorFabb, FormFutura, Forward AM, Innofil3D, REAL, TM3D, UltiMaker | Forward AM&#58; BASF filed insolvency Nov 2024; acquired by Stratasys May 2025. |
 | Poland | 9 | Devil Design, Fiberlogy, Nebula, Noctuo, Plast-Spaw, Rosa3D, Spectrum, Tarfuse, The Filament | Top EU mfr hub. Fillamentum is Czech; Polymaker is Chinese — both corrected out. |
@@ -284,7 +284,6 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | XYZ Junior | Proprietary cart. | 600 g | 170 | 53 | 55 | — | Plastic | ID |
 | XZN | PETG | 1 kg | 195 | 56 | 58 | 135 | Plastic | OS |
 | Ziro | PLA | 1 kg | &#126;200 | &#126;54 | &#126;65 | 226 | Plastic | TH |
-| ZZ Test Brand | PLA 1 kg | — | 200 | — | — | — | — | CM |
 
 ## About the numbers
 
