@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**209 brands · 36 countries · 206 spool sizes · updated December 13, 2026**
+**210 brands · 36 countries · 207 spool sizes · updated December 27, 2026**
 
 **Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
 
@@ -39,7 +39,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
-| China | 60 | Alfawise, Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, FusRock, GEEETECH, Honeycomb Drone, IEMAI, Inslogic, iSANMATE, Jayo, Kingroon, LDO Motors, MIKA3D / BUD3D, OVV3D, Polymaker/PolyTerra, PRILINE, QIDI, Reprapper / Octave, Sainsmart, Sovol, Stronghero3D, SUNLU, Tiertime (PP3DP), Tinmorry, Toksen3D, TTYT3D, Voxelabs, XZN, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
+| China | 60 | Alfawise, Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, FusRock, GEEETECH, Honeycomb Drone, IEMAI, Inslogic, iSANMATE, Jayo, Kingroon, LDO Motors, MIKA3D / BUD3D, NOVTAU, OVV3D, Polymaker/PolyTerra, PRILINE, QIDI, Reprapper / Octave, Sainsmart, Sovol, Stronghero3D, SUNLU, Tiertime (PP3DP), Tinmorry, Toksen3D, TTYT3D, Voxelabs, XZN, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
 | USA | 57 | 3D Solutech, 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, Gizmo Dorks, GreenGate3D, Hatchbox, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MadeSolid, MakerBot, MakeShaper, MatterHackers, McMaster-Carr, McMaster3D, Monoprice, NinjaTek, Overture, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, Taulman3D, UltiMachine, VO3D, Voxel PLA, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
 | Germany | 9 | Bavaria, DasFilament, Ensina, Filament Unger, Nexeo, OWL-Filament, PrintBed, R3D, Recyclingfabrik | OWL&#58; widest std DE spool. Recyclingfabrik&#58; accepts waste for credits. |
 | Netherlands | 9 | 2PrintBeta, 3D4Makers, colorFabb, FormFutura, Forward AM, Innofil3D, REAL, TM3D, UltiMaker | Forward AM&#58; BASF filed insolvency Nov 2024; acquired by Stratasys May 2025. |
@@ -324,6 +324,7 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | NinjaFlex / NinjaTek | 500 g | 500 g | 200 | 52 | 54 | 329 | Plastic | TH/ID |
 | NinjaFlex / NinjaTek | 1 kg | 1 kg | 202 | 52 | 75 | — | Plastic | CM |
 | Nobufil | 850 g – 1 kg | 850 g–1 kg | 200 | &#126;53 | 68 | — | Plastic | 3J |
+| NOVTAU | 1 kg plastic spool | 1 kg | 200 | 54 | 66 | 145 | Plastic | MF |
 
 ### Spools O
 
