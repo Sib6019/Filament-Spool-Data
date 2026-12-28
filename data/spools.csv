@@ -12,9 +12,9 @@ brand,product,filament_weight,od_mm,id_mm,width_mm,empty_g,spool_material,source
 3Dom / 3D Fuel,All materials,1 kg,203,50,73,,Plastic,ID,
 3DQF,PLA / PETG 1 kg,1 kg,~200,70,~65,,Cardboard Mk19,MF/EST,Greater Manchester; 70mm ID = very wide; reduces to ~64mm with July 2024 printed insert; AMS needs adapter; all components UK-made; 0.03mm tol
 3DTomorrow,PLA / CF-PLA 1 kg,1 kg,~200,~52,~65,,Cardboard,EST,manufacturer + print service; ±0.03mm tol; recyclable cardboard spool
-add:north,500 g,500 g,200,~53,41,,Plastic,3J,
-add:north,750 g,750 g,200,~53,53,,Plastic,3J,
-add:north,1 kg,1 kg,200,~53,67,,Plastic,3J,
+add:north,500 g,500 g,200,~53,41,175,Plastic,3J/SDB,
+add:north,750 g,750 g,200,~53,53,207,Plastic,3J/SDB,
+add:north,1 kg,1 kg,200,~53,67,238,Plastic,3J/SDB,
 Alfawise,Plastic Spool 1,1 kg,200,55.8,67,152,Plastic,OS,
 Alfawise,Plastic Spool 2,1 kg,199,57.2,63,196,Plastic,OS,
 American Filament,All 1 kg,1 kg,200,52,67,210–220,Plastic HIPS,MF,"Huntsville AL; mfr FAQ: 200/52/67mm, 210–220g; community data claims 310–320g"
@@ -24,8 +24,8 @@ Atomic Filament,2016 batch,1 kg,201,52,74,306,Plastic,TH,
 Aurapol,PLA 1 kg (CZ),1 kg,200,55,70,225,Plastic,OS/PR,Znojmo
 Azure Film,500 g,500 g,198,55,50,,Plastic,3J,
 Azure Film,650–750 g,650–750 g,200,55,63.4,,Plastic,3J,
-Azure Film,1 kg,1 kg,200,55,63.4,,Plastic,3J,
-Bambu Lab,Standard 1 kg,1 kg,200,55,67,~140,Plastic,MF,
+Azure Film,1 kg,1 kg,200,55,63.4,~164,Plastic,3J/SDB,
+Bambu Lab,Standard 1 kg,1 kg,200,55,67,~250,Plastic,MF/SDB,plastic reusable spool; weight from SpoolmanDB and store listings
 Bavaria Filaments,Standard,1 kg,200,53,~67,,Plastic,CM,
 BIQU,1 kg,1 kg,200,~53,67,,Plastic,3J,
 Bolson Materials,ABS / ASA 1 kg,1 kg,~200,~52,~65,,Plastic,EST,"Brazil, Indiana; dist. by Argyle Materials; engineering ABS/ASA"
@@ -53,7 +53,7 @@ eSun,PLA/ABS clear,1 kg,200,52,64,253,Plastic,TH,
 eSun,Inland,1 kg,199,53,67,224,Plastic,TH,
 eSun,PLA+ cardboard,1 kg,,54,62,147–171,Cardboard,OS,
 eSun,3 kg large,3 kg,270,50,100,,Plastic,MF,
-Extrudr,750–800 g,750–800 g,200,53,55,,Plastic,3J/CM,
+Extrudr,750–800 g,750–800 g,200,53,55,260,Plastic,3J/CM/SDB,
 Extrudr,1 kg – 1.1 kg,1–1.1 kg,200,53,68,,Plastic,3J/CM,
 Extrudr,"large, up to 9 kg",up to 9 kg,varies,~52,varies,,Plastic,MF,
 Feel-Color,PLA 1 kg (IT),1 kg,~200,~52,~65,,Plastic,EST,Italy; active status unconfirmed 2026
@@ -87,7 +87,7 @@ Francofil,750 g – 1 kg,750 g–1 kg,200,~53,67,,Plastic,3J,
 Fremover,PLA+ / PLA / PETG 1 kg,1 kg,~200,~52,~65,,Plastic,EST,Fremover LLC; Medley FL — Miami metro; brand tagline: Global Electronics; PLA+ flagship; 1.75mm ±0.03mm; vacuum-sealed; sold via Amazon/Walmart/own site + SUPPLIES3D bundle w/ IIID MAX + DynaLabs; “USA Made” claim unverified independently; quality reports mixed; spool dims not published
 Funflag,Standard,1 kg,197,55,66,,Plastic,ID,
 FusRock,All materials,1 kg,200,50,64,228,PC (120°C),MF,
-GEEETECH,1 kg,1 kg,198,~53,60,,Plastic,3J,
+GEEETECH,1 kg,1 kg,198,~53,60,180,Plastic,3J/SDB,
 Gizmo Dorks,200 g sample,200 g,130,38,51,,Plastic,MF,
 Gizmo Dorks,1 kg,1 kg,195,55,63,,Plastic,MF,
 Gizmo Dorks,5 kg large,5 kg,298,32,156,,Plastic HIPS,MF,
@@ -147,7 +147,7 @@ MonoPrice,PLA,1 kg,194,39,78,221,Plastic,TH,
 Nexeo,500 g,500 g,200,~52,55,,Plastic,3J,
 NinjaFlex / NinjaTek,500 g,500 g,200,52,54,329,Plastic,TH/ID,
 NinjaFlex / NinjaTek,1 kg,1 kg,202,52,75,,Plastic,CM,
-Nobufil,850 g – 1 kg,850 g–1 kg,200,~53,68,,Plastic,3J,
+Nobufil,850 g – 1 kg,850 g–1 kg,200,~53,68,234,Plastic,3J/SDB,
 NOVTAU,1 kg plastic spool,1 kg,200,54,66,145,Plastic,MF,novtau.com; cardboard version is made to order
 Otsuka Chem. (Poticon),NTL34M/NTL34MB/NTL36,1 kg,,,,,Plastic,MF,Osaka; TISMO potassium titanate fiber composite; 1.75mm ±0.05mm; NTL34M 114MPa/129.9°C HDT; NTL34MB (black) 152°C HDT; NTL36 145 MPa/139.2°C HDT; no hardened nozzle req.; spool dims TBD
 Otsuka Chem. (Poticon),RT4 (high heat),1 kg,,,,,Plastic,MF,PEEK/PEI-class heat resistance; 266.8°C HDT @0.45MPa; density 1.51 g/cm³; Tg 89°C; validated on Gutenberg G-ZERO; spool dims TBD
@@ -163,8 +163,8 @@ Polymaker PolyTerra,1 kg cardboard,1 kg,200,56,67,147,Cardboard,OS,needs AMS ada
 PP3DP / Tiertime,Standard,500 g,200,52,56,,Plastic,ID,
 Priline,PLA / CF / Wood / TPU,1 kg,200,56,72,,Plastic,MF,"founded 2013; MF-confirmed 7.87/2.83/2.20in = 200/72/56mm; 72mm W EXCEEDS AMS 68mm limit, fits QIDI BOX 72mm exactly; ±0.02mm PLA; CCD closed-loop QC; PLA/TPU/Wood/CF-PLA/PETG/ASA/PC/Silk/Flex/Glow"
 PrintBed,PLA,1 kg,200,57,64,217,Plastic,OS,
-Proto-pasta,500 g cardboard,500 g,200,~52,~55,,Cardboard,3J,old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit
-Proto-pasta,1 kg cardboard,1 kg,200,~52,~65,,Cardboard,3J,old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit
+Proto-pasta,500 g cardboard,500 g,200,~52,~55,,Cardboard,3J,old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit; since June 2026 sold on plastic sides with a cardboard core; new sizes not published
+Proto-pasta,1 kg cardboard,1 kg,200,~52,~65,,Cardboard,3J,old 203 mm spools need an AMS adapter or lid riser; 2023+ 199.5 mm spools fit; since June 2026 sold on plastic sides with a cardboard core; new sizes not published
 Prusament,PETG 1 kg,1 kg,200,51,68,205,Plastic,OS,
 Prusament,2 kg,2 kg,200,52,123,,Plastic,CM,
 purefil,PLA / PETG / ABS 1 kg,1 kg,~200,~52,~65,,Plastic,EST,Switzerland’s largest filament shop+mfr; custom colors; technical+composite grades; reusable spool option

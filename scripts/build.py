@@ -14,7 +14,7 @@ SOURCES = [
     ("MF", "Manufacturer"), ("OS", "OnlySpoolz.com, measured with calipers"),
     ("TH", "Thrinter / MatterHackers database"), ("ID", "iDig3Dprinting.co.uk"),
     ("3J", "3DJake AMS guide"), ("MH", "MatterHackers knowledge base"),
-    ("CM", "Community measurement"),
+    ("CM", "Community measurement"), ("SDB", "SpoolmanDB, empty weight only"),
     ("EST", "Estimate based on a typical spool, not confirmed"), ("AM, PR", "Not explained in the original list"),
 ]
 REPO = "https://github.com/Sib6019/Filament-Spool-Data"

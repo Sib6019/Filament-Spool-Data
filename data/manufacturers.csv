@@ -1,19 +1,19 @@
 brand,country,notes
-2PrintBeta,Netherlands,
-3D FilaPrint,UK,
+2PrintBeta,Germany,Konstanz
+3D FilaPrint,UK,closed in 2024
 3D Fusion,South Africa,
 3D Meta,Australia,
 3D Printz,UK,
 3D Solutech,USA,Seattle WA; where the filament is made is not confirmed
-3D Supply Source,Not confirmed,
+3D Supply Source,Not confirmed,an old supplier list says it ships from the USA
 3D-Fuel,USA,
-3D4Makers,Netherlands,PEEK/PEKK/PEI/PPSU; water-free
+3D4M (3D4Makers),Netherlands,renamed from 3D4Makers in October 2026; Haarlem; PEEK/PEKK/PEI/PPSU; water-free
 3DE (3D Eksperten),Denmark,house brand of the shop 3D Eksperten
-3DGenius / Dikale 3D,Not confirmed,
+3DGenius / Dikale 3D,China,both trademarks are held by a Shenzhen company
 3DJake,Austria,retail
 3Dplast,Ukraine,Vyshhorod
 3DQF,UK,70mm ID
-3DTomorrow,UK,
+3DTomorrow,UK,business for sale since September 2026; orders turned off
 3DTrcek,Slovenia,
 3DXTech,USA,ISO 9001:2015 cert 2025
 Accreate,India,
@@ -23,7 +23,7 @@ Almighty Fila,India,
 Alpaplastic,Italy,
 American Filament,USA,
 Amolen,China,
-AnkerMake,China,
+AnkerMake,China,stopped selling 3D printers in 2025; no filament seen on its site (Dec 2026)
 Anycubic,China,
 Ariane Plast,France,
 Atomic,USA,
@@ -37,8 +37,8 @@ Bilby3D,Australia,
 BIQU,China,
 Bolson Materials,USA,"Brazil, Indiana; engineering ABS/ASA"
 BOZE,Ukraine,
-bq,Spain,Madrid; also made 3D printers
-Braskem,Brazil,PP
+bq,Spain,Madrid; also made 3D printers; reported going into liquidation in 2021
+Braskem,Brazil,PP; ended its filament business (Xtellar) in June 2024
 Canadian Filaments,Canada,
 CC3D,China,
 CCF,Turkey,
@@ -46,7 +46,7 @@ CCTREE,China,195mm—AMS-incompat
 Cliever,Brazil,
 CoLiDo (Print-Rite),China,Hong Kong HQ; plant in Zhuhai
 colorFabb,Netherlands,Belfeld; PC/PS spools
-Copper 3D,Chile,
+Copper 3D,Chile,the old website address now leads to an unrelated site
 Creality,China,
 CREAMELT,Switzerland,TPU-R recycled ski boots
 Crofil 3D,Croatia,
@@ -87,7 +87,7 @@ FiloAlfa,Italy,MAIP—BioFlex medical TPE
 FilX,South Africa,Cape Town
 FlashForge,China,
 FormFutura,Netherlands,Nijmegen
-Forward AM,Netherlands,now Mass Additive Mfg GmbH under Stratasys; was BASF
+Forward AM,Germany,"Rheinmünster; sold by AM Marketplace GmbH; was BASF, assets bought by Stratasys in 2025"
 Francofil,France,
 Fremover LLC,USA,"Medley FL, PLA+/PLA/PETG"
 Funflag,Not confirmed,
@@ -106,25 +106,25 @@ IEMAI,China,
 IIID MAX,USA,196.85mm OD—AMS-incompat
 Inkolor,Switzerland,CO2-neutral
 Inland,USA,
-Innofil3D,Netherlands,
+Innofil3D,Netherlands,Emmen; bought by BASF in 2017; range became part of Forward AM
 Inslogic,China,also described as Hong Kong based
-Invent-a-Part,Not confirmed,
+Invent-a-Part,USA,"Springville UT, from an old listing; marked closed on a map site"
 iSANMATE,China,
 Istanbul Filament,Turkey,
 Jayo,China,sister brand of SUNLU
-Jessie/Printed Solid,USA,Newark DE—Prusa Research
-JustPLA,Not confirmed,
+Jessie/Printed Solid,USA,Newark DE—Prusa Research; company reported renamed Prusa USA; filament is still called Jessie
+JustPLA,USA,"San Jose CA, from an old listing"
 Kingroon,China,
 Kiwi 3D,Australia,
 Kremen,Russia,
 LDO Motors,China,mainly a motor maker
 Lyten,USA,"San Jose, graphene PA12"
-MadeSolid,USA,Emeryville / Oakland CA
+MadeSolid,USA,Emeryville / Oakland CA; appears closed; not confirmed
 Magic Filament,Iran,
 MakerBot,USA,Brooklyn NY; merged into UltiMaker in 2022
-MakerHero,Australia,
+MakerHero,Brazil,Florianópolis; formerly FilipeFlop
 Makerment,Turkey,
-MakeShaper,USA,
+MakeShaper,USA,the old website address now leads to an unrelated site
 Matter3D,Canada,
 MatterHackers,USA,
 McMaster-Carr,USA,"distributor, not a filament maker"
@@ -180,15 +180,15 @@ Sainsmart,China,
 Sizan,Iran,
 Solidspace,India,
 Sovol,China,
-Spectrum,Poland,
+Spectrum,Poland,Blue Gravity Capital bought a majority of Spectrum Group in June 2026
 Spool3D,Canada,
 Stronghero3D,China,
 SUNLU,China,+Jayo
 Swedament,Sweden,
 SWISSFIL,Switzerland,
 Tarfuse,Poland,
-Taulman3D,USA,bought by Braskem in January 2023
-The Filament,Poland,
+Taulman3D,USA,CLOSED: bought by Braskem in 2023; Braskem ended its filament business in June 2024. The old website now shows unrelated content
+The Filament,Poland,brand of Spectrum Group
 Tiertime (PP3DP),China,Beijing; UP 3D printers
 Tinmorry,China,
 TM3D,Netherlands,in-house extrusion+own spools
@@ -199,7 +199,7 @@ TTYT3D,China,193mm OD—AMS-incompatible
 U3DF,Ukraine,Kyiv
 UltiMachine,USA,South Pittsburg TN
 UltiMaker,Netherlands,
-Verbatim,Japan,DISCONTINUED ~2020
+Verbatim,Japan,"sometimes reported as discontinued, but filament is still shown on its European site (Dec 2026)"
 VO3D,USA,
 Voxel PLA,USA,Southern California; where the filament is made is not confirmed
 Voxelabs,China,

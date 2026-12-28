@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**210 brands · 36 countries · 207 spool sizes · updated December 27, 2026**
+**210 brands · 36 countries · 207 spool sizes · updated December 28, 2026**
 
 **Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
 
@@ -39,12 +39,12 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
-| China | 60 | Alfawise, Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, FusRock, GEEETECH, Honeycomb Drone, IEMAI, Inslogic, iSANMATE, Jayo, Kingroon, LDO Motors, MIKA3D / BUD3D, NOVTAU, OVV3D, Polymaker/PolyTerra, PRILINE, QIDI, Reprapper / Octave, Sainsmart, Sovol, Stronghero3D, SUNLU, Tiertime (PP3DP), Tinmorry, Toksen3D, TTYT3D, Voxelabs, XZN, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
-| USA | 57 | 3D Solutech, 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, Gizmo Dorks, GreenGate3D, Hatchbox, IC3D, IIID MAX, Inland, Jessie/Printed Solid, Lyten, MadeSolid, MakerBot, MakeShaper, MatterHackers, McMaster-Carr, McMaster3D, Monoprice, NinjaTek, Overture, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, Taulman3D, UltiMachine, VO3D, Voxel PLA, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
-| Germany | 9 | Bavaria, DasFilament, Ensina, Filament Unger, Nexeo, OWL-Filament, PrintBed, R3D, Recyclingfabrik | OWL&#58; widest std DE spool. Recyclingfabrik&#58; accepts waste for credits. |
-| Netherlands | 9 | 2PrintBeta, 3D4Makers, colorFabb, FormFutura, Forward AM, Innofil3D, REAL, TM3D, UltiMaker | Forward AM&#58; BASF filed insolvency Nov 2024; acquired by Stratasys May 2025. |
+| China | 60 | 3DGenius / Dikale 3D, Alfawise, Amolen, AnkerMake, Anycubic, Bambu Lab, BIQU, CC3D, CCTREE, CoLiDo (Print-Rite), Creality, Dremel DigiLab, Duramic, Elegoo, Eryone, eSUN, FlashForge, FusRock, GEEETECH, Honeycomb Drone, IEMAI, Inslogic, iSANMATE, Jayo, Kingroon, LDO Motors, MIKA3D / BUD3D, NOVTAU, OVV3D, Polymaker/PolyTerra, PRILINE, QIDI, Reprapper / Octave, Sainsmart, Sovol, Stronghero3D, SUNLU, Tiertime (PP3DP), Tinmorry, Toksen3D, TTYT3D, Voxelabs, XZN, Ziro | Dominant global supplier. Polymaker HQ Changshu. Dremel mfr in CN. Priline&#58; MF-confirmed 200/56/72mm, W exceeds AMS 68mm. Toksen3D&#58; US-warehoused stock now avail. CoLiDo&#58; brand of Print-Rite (Hong Kong HQ; plant in Zhuhai CN). |
+| USA | 57 | 3D Solutech, 3D-Fuel, 3DXTech, American Filament, Atomic, Bolson Materials, DrPrintsAlot, Fremover LLC, Gizmo Dorks, GreenGate3D, Hatchbox, IC3D, IIID MAX, Inland, Invent-a-Part, Jessie/Printed Solid, JustPLA, Lyten, MadeSolid, MakerBot, MakeShaper, MatterHackers, McMaster-Carr, McMaster3D, Monoprice, NinjaTek, Overture, Pivot AM, Polar Filament, Proto-pasta, Push Plastic, Taulman3D, UltiMachine, VO3D, Voxel PLA, ZYLtech | 57 documented brands — world’s largest domestic count. Michigan &#35;1 state. Push Plastic&#58; CAGE 8CH52. Jessie&#58; fully domestic DE/NE/IL/IN. IIID MAX 196.85mm OD AMS-incompat. Fremover&#58; Medley FL (Miami metro), bundled w/ IIID MAX+DynaLabs. |
+| Germany | 11 | 2PrintBeta, Bavaria, DasFilament, Ensina, Filament Unger, Forward AM, Nexeo, OWL-Filament, PrintBed, R3D, Recyclingfabrik | OWL&#58; widest std DE spool. Recyclingfabrik&#58; accepts waste for credits. Forward AM&#58; BASF spin-off filed insolvency Nov 2024; assets acquired by Stratasys May 2025. |
+| Netherlands | 9 | 3D4M (3D4Makers), colorFabb, FormFutura, Innofil3D, REAL, TM3D, UltiMaker | 3D4Makers became 3D4M in October 2026. |
 | Poland | 9 | Devil Design, Fiberlogy, Nebula, Noctuo, Plast-Spaw, Rosa3D, Spectrum, Tarfuse, The Filament | Top EU mfr hub. Fillamentum is Czech; Polymaker is Chinese — both corrected out. |
-| Australia | 7 | 3D Meta, Aurarum, Bilby3D, DrEmc, Kiwi 3D, MakerHero, OzFDM | OzFDM best-documented AU brand. |
+| Australia | 7 | 3D Meta, Aurarum, Bilby3D, DrEmc, Kiwi 3D, OzFDM | OzFDM best-documented AU brand. |
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
@@ -61,16 +61,16 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 | South Africa | 5 | 3D Fusion, Emrin, Filament Factory, FilX, SA Filament | &#35;1 Africa. Emrin&#58; spooless option. |
 | Switzerland | 4 | CREAMELT, Inkolor, purefil, SWISSFIL | SWISSFIL&#58; cardboard w/ water-soluble glue. |
 | Austria | 3 | 3DJake, Extrudr, Nobufil | Nobufil&#58; 100% recycled industrial waste. |
+| Brazil | 3 | Braskem, Cliever, MakerHero | Braskem bought Taulman3D in 2023 and ended its filament business in June 2024. |
 | Canada | 3 | Canadian Filaments, Matter3D, Spool3D | All standard &#126;200mm OD. |
-| Iran | 3 | Filamax, Magic Filament, Sizan | Sanctions-driven self-sufficiency since &#126;2015. |
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
+| Iran | 3 | Filamax, Magic Filament, Sizan | Sanctions-driven self-sufficiency since &#126;2015. |
 | Spain | 3 | bq, Eolas Prints, Recreus | Recreus&#58; invented flexible FDM (FilaFlex 2012). |
 | Sweden | 3 | add&#58;north, PrimaSelect, Swedament | add&#58;north 200mm OD, 41-67mm W. |
 | Argentina | 2 | PrintaLot, Trimaker | PrintaLot&#58; S. America’s largest brand. |
 | Belgium | 2 | Goedis, ICE Filaments | ICE Filaments is Belgian. |
-| Brazil | 2 | Braskem, Cliever | Braskem acquired Taulman3D 2023. |
 | France | 2 | Ariane Plast, Francofil | KIMYA (Armor Group) DEFUNCT Nov 2024. |
 
 | Country | Known | Brands listed | Notes |
@@ -93,7 +93,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 
 | Country | Known | Brands listed | Notes |
 |---|---|---|---|
-| Not confirmed | 6 | 3D Supply Source, 3DGenius / Dikale 3D, Filamex, Funflag, Invent-a-Part, JustPLA | Country not found yet. If you know one, please suggest a correction. |
+| Not confirmed | 3 | 3D Supply Source, Filamex, Funflag | Country not found yet. If you know one, please suggest a correction. |
 
 ## Spool sizes
 
@@ -123,9 +123,9 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 
 | Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
 |---|---|---|---|---|---|---|---|---|
-| add&#58;north | 500 g | 500 g | 200 | &#126;53 | 41 | — | Plastic | 3J |
-| add&#58;north | 750 g | 750 g | 200 | &#126;53 | 53 | — | Plastic | 3J |
-| add&#58;north | 1 kg | 1 kg | 200 | &#126;53 | 67 | — | Plastic | 3J |
+| add&#58;north | 500 g | 500 g | 200 | &#126;53 | 41 | 175 | Plastic | 3J/SDB |
+| add&#58;north | 750 g | 750 g | 200 | &#126;53 | 53 | 207 | Plastic | 3J/SDB |
+| add&#58;north | 1 kg | 1 kg | 200 | &#126;53 | 67 | 238 | Plastic | 3J/SDB |
 | Alfawise | Plastic Spool 1 | 1 kg | 200 | 55.8 | 67 | 152 | Plastic | OS |
 | Alfawise | Plastic Spool 2 | 1 kg | 199 | 57.2 | 63 | 196 | Plastic | OS |
 | American Filament | All 1 kg | 1 kg | 200 | 52 | 67 | 210–220 | Plastic HIPS | MF |
@@ -135,13 +135,13 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Aurapol | PLA 1 kg (CZ) | 1 kg | 200 | 55 | 70 | 225 | Plastic | OS/PR |
 | Azure Film | 500 g | 500 g | 198 | 55 | 50 | — | Plastic | 3J |
 | Azure Film | 650–750 g | 650–750 g | 200 | 55 | 63.4 | — | Plastic | 3J |
-| Azure Film | 1 kg | 1 kg | 200 | 55 | 63.4 | — | Plastic | 3J |
+| Azure Film | 1 kg | 1 kg | 200 | 55 | 63.4 | &#126;164 | Plastic | 3J/SDB |
 
 ### Spools B
 
 | Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
 |---|---|---|---|---|---|---|---|---|
-| Bambu Lab | Standard 1 kg | 1 kg | 200 | 55 | 67 | &#126;140 | Plastic | MF |
+| Bambu Lab | Standard 1 kg | 1 kg | 200 | 55 | 67 | &#126;250 | Plastic | MF/SDB |
 | Bavaria Filaments | Standard | 1 kg | 200 | 53 | &#126;67 | — | Plastic | CM |
 | BIQU | 1 kg | 1 kg | 200 | &#126;53 | 67 | — | Plastic | 3J |
 | Bolson Materials | ABS / ASA 1 kg | 1 kg | &#126;200 | &#126;52 | &#126;65 | — | Plastic | EST |
@@ -184,7 +184,7 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | eSun | Inland | 1 kg | 199 | 53 | 67 | 224 | Plastic | TH |
 | eSun | PLA+ cardboard | 1 kg | — | 54 | 62 | 147–171 | Cardboard | OS |
 | eSun | 3 kg large | 3 kg | 270 | 50 | 100 | — | Plastic | MF |
-| Extrudr | 750–800 g | 750–800 g | 200 | 53 | 55 | — | Plastic | 3J/CM |
+| Extrudr | 750–800 g | 750–800 g | 200 | 53 | 55 | 260 | Plastic | 3J/CM/SDB |
 | Extrudr | 1 kg – 1.1 kg | 1–1.1 kg | 200 | 53 | 68 | — | Plastic | 3J/CM |
 | Extrudr | large, up to 9 kg | up to 9 kg | varies | &#126;52 | varies | — | Plastic | MF |
 
@@ -228,7 +228,7 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 
 | Brand | Product | Filament | OD mm | ID mm | Width mm | Empty g | Spool | Source |
 |---|---|---|---|---|---|---|---|---|
-| GEEETECH | 1 kg | 1 kg | 198 | &#126;53 | 60 | — | Plastic | 3J |
+| GEEETECH | 1 kg | 1 kg | 198 | &#126;53 | 60 | 180 | Plastic | 3J/SDB |
 | Gizmo Dorks | 200 g sample | 200 g | 130 | 38 | 51 | — | Plastic | MF |
 | Gizmo Dorks | 1 kg | 1 kg | 195 | 55 | 63 | — | Plastic | MF |
 | Gizmo Dorks | 5 kg large | 5 kg | 298 | 32 | 156 | — | Plastic HIPS | MF |
@@ -323,7 +323,7 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 | Nexeo | 500 g | 500 g | 200 | &#126;52 | 55 | — | Plastic | 3J |
 | NinjaFlex / NinjaTek | 500 g | 500 g | 200 | 52 | 54 | 329 | Plastic | TH/ID |
 | NinjaFlex / NinjaTek | 1 kg | 1 kg | 202 | 52 | 75 | — | Plastic | CM |
-| Nobufil | 850 g – 1 kg | 850 g–1 kg | 200 | &#126;53 | 68 | — | Plastic | 3J |
+| Nobufil | 850 g – 1 kg | 850 g–1 kg | 200 | &#126;53 | 68 | 234 | Plastic | 3J/SDB |
 | NOVTAU | 1 kg plastic spool | 1 kg | 200 | 54 | 66 | 145 | Plastic | MF |
 
 ### Spools O
@@ -438,6 +438,6 @@ OD is the outside diameter. ID is the hub hole. Notes for each spool are in the 
 - `~` means an estimate. `—` means not published or not measured.
 - Sizes can change between production runs, so measure your spool before relying on a tight fit.
 - Prices and company details in the notes were gathered in 2026 and may be out of date.
-- Source codes: **MF** Manufacturer; **OS** OnlySpoolz.com, measured with calipers; **TH** Thrinter / MatterHackers database; **ID** iDig3Dprinting.co.uk; **3J** 3DJake AMS guide; **MH** MatterHackers knowledge base; **CM** Community measurement; **EST** Estimate based on a typical spool, not confirmed; **AM, PR** Not explained in the original list.
+- Source codes: **MF** Manufacturer; **OS** OnlySpoolz.com, measured with calipers; **TH** Thrinter / MatterHackers database; **ID** iDig3Dprinting.co.uk; **3J** 3DJake AMS guide; **MH** MatterHackers knowledge base; **CM** Community measurement; **SDB** SpoolmanDB, empty weight only; **EST** Estimate based on a typical spool, not confirmed; **AM, PR** Not explained in the original list.
 
 This page, the web page and the PDFs are rebuilt from the files in [data](data). Edit those, not this page.
