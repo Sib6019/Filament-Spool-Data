@@ -46,6 +46,7 @@ td.w { min-width: 260px; }
 <button data-tab="spools" aria-pressed="true">Spool sizes</button>
 <button data-tab="makers" aria-pressed="false">Manufacturers</button>
 <button data-tab="fits" aria-pressed="false">What fits</button>
+<button data-tab="quick" aria-pressed="false">Quick reference</button>
 <input id="q" type="search" placeholder="Search this list" aria-label="Search this list">
 <span id="count" role="status"></span>
 <span class="links"><a href="pdf/filament-spool-sizes.pdf">Spool PDF</a><a href="pdf/filament-manufacturers.pdf">Manufacturer PDF</a><a href="__REPO__/issues/new?template=suggestion.yml" title="Please include a website link so the information can be checked">Suggest a change</a></span>
@@ -55,6 +56,7 @@ td.w { min-width: 260px; }
 <section id="spools">__SPOOLS__<div class="about">__ABOUT__</div></section>
 <section id="makers" hidden>__MAKERS__</section>
 <section id="fits" hidden>__FITS__</section>
+<section id="quick" hidden>__QUICK__</section>
 </main>
 <script>
 const $ = s => document.querySelector(s), q = $('#q'), tabs = [...document.querySelectorAll('[data-tab]')];

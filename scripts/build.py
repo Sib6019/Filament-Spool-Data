@@ -83,6 +83,7 @@ def web_page(data, updated):
                         [[m["brand"], m["country"], m["notes"]] for m in data["manufacturers"]], ["Notes"])
                   + f'<div class="about">{BASED}</div>',
         "FITS": table(FIT_HEAD, [list(r.values()) for r in data["fit_limits"]], ["Hub (ID) notes"]),
+        "QUICK": table(QUICK_HEAD, [list(r.values()) for r in data["quick_reference"]], ["Notes"]),
         "ABOUT": "OD is the outside diameter and ID is the hub hole. ~ means an estimate. A dash means not published or not "
                  "measured. Measure your spool before relying on a tight fit. Source codes: "
                  + esc("; ".join(f"{k} = {v}" for k, v in SOURCES)) + ".",

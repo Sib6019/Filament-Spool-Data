@@ -41,11 +41,12 @@ td.w { min-width: 260px; }
 </head>
 <body>
 <header>
-<h1>Filament Reference</h1><p>210 brands · 36 countries · 207 spool sizes · updated December 29, 2026</p>
+<h1>Filament Reference</h1><p>210 brands · 36 countries · 207 spool sizes · updated December 28, 2026</p>
 <nav>
 <button data-tab="spools" aria-pressed="true">Spool sizes</button>
 <button data-tab="makers" aria-pressed="false">Manufacturers</button>
 <button data-tab="fits" aria-pressed="false">What fits</button>
+<button data-tab="quick" aria-pressed="false">Quick reference</button>
 <input id="q" type="search" placeholder="Search this list" aria-label="Search this list">
 <span id="count" role="status"></span>
 <span class="links"><a href="pdf/filament-spool-sizes.pdf">Spool PDF</a><a href="pdf/filament-manufacturers.pdf">Manufacturer PDF</a><a href="https://github.com/Sib6019/Filament-Spool-Data/issues/new?template=suggestion.yml" title="Please include a website link so the information can be checked">Suggest a change</a></span>
@@ -485,6 +486,17 @@ td.w { min-width: 260px; }
 <tr><th scope="row">Anycubic ACE Pro / ACE 2 Pro</th><td class="n">195–200</td><td class="n">60–68</td><td class="w">No published limit found; sizes from store and manual copies</td><td class="n">Not advised</td></tr>
 <tr><th scope="row">Elegoo CANVAS</th><td class="n">No published limit found</td><td class="n">40–70</td><td class="w">53–58mm; confirmed for the first Centauri Carbon only</td><td class="n">Not stated</td></tr>
 <tr><th scope="row">Snapmaker U1</th><td class="n">No published limit found</td><td class="n">Up to 70</td><td class="w">52–60mm; spools up to 1 kg</td><td class="n">Not stated</td></tr>
+</tbody></table></section>
+<section id="quick" hidden><table><thead><tr><th scope="col">Category</th><th scope="col">OD</th><th scope="col">ID</th><th scope="col">Notes</th></tr></thead><tbody>
+<tr><th scope="row">1 kg standard (most brands)</th><td class="n">194–204 mm</td><td class="n">50–58 mm</td><td class="w">~200 mm OD / ~52–55 mm ID is de facto standard</td></tr>
+<tr><th scope="row">1 kg outliers (large hub)</th><td class="n">195–202 mm</td><td class="n">60–75 mm</td><td class="w">Kingroon, Stronghero, Sunlu, OVV3D, Anycubic — need hub adapter</td></tr>
+<tr><th scope="row">1 kg outliers (small/odd OD)</th><td class="n">127–180 mm</td><td class="n">19–57 mm</td><td class="w">Taulman, JustPLA, bq, Sainsmart — non-standard; check before buying</td></tr>
+<tr><th scope="row">250 g / mini spools</th><td class="n">130–150 mm</td><td class="n">38–63 mm</td><td class="w">OD too small for Bambu AMS, QIDI BOX, Creality CFS and Anycubic ACE without an adapter; no OD limit found for Elegoo CANVAS or Snapmaker U1</td></tr>
+<tr><th scope="row">Proprietary spools</th><td class="n">165–203 mm</td><td class="n">25–54 mm</td><td class="w">Robox (25mm ID!), XYZ Da Vinci/Junior — not interchangeable</td></tr>
+<tr><th scope="row">2–3 kg large spools</th><td class="n">250–300 mm</td><td class="n">50–55 mm</td><td class="w">Exceed all AMS limits; external roller holder required</td></tr>
+<tr><th scope="row">4.5–8.5 kg XL spools</th><td class="n">350–355 mm</td><td class="n">36–52 mm</td><td class="w">Spectrum, Filamentive — industrial use; hub narrows to 36mm</td></tr>
+<tr><th scope="row">Bambu Lab AMS tolerance</th><td class="n">197–202 mm</td><td class="n">50–68mm wide</td><td class="w">Strict OD band; cardboard needs adapter ring</td></tr>
+<tr><th scope="row">QIDI BOX tolerance</th><td class="n">195–202 mm</td><td class="n">50–72mm wide</td><td class="w">195 mm needs spool adapter; plastic spools only</td></tr>
 </tbody></table></section>
 </main>
 <script>
