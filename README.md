@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**210 brands · 36 countries · 207 spool sizes · updated December 28, 2026**
+**210 brands · 36 countries · 207 spool sizes · updated December 29, 2026**
 
 **Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
 
