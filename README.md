@@ -2,7 +2,7 @@
 
 Who makes 3D printer filament, where they are, and what size their spools are.
 
-**210 brands · 36 countries · 207 spool sizes · updated December 29, 2026**
+**210 brands · 36 countries · 207 spool sizes · updated December 28, 2026**
 
 **Easiest to read:** [open the web page](https://sib6019.github.io/Filament-Spool-Data/). The headings stay in view as you scroll, and you can search.
 
@@ -33,7 +33,7 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 | 1 kg standard (most brands) | 194–204 mm | 50–58 mm | &#126;200 mm OD / &#126;52–55 mm ID is de facto standard |
 | 1 kg outliers (large hub) | 195–202 mm | 60–75 mm | Kingroon, Stronghero, Sunlu, OVV3D, Anycubic — need hub adapter |
 | 1 kg outliers (small/odd OD) | 127–180 mm | 19–57 mm | Taulman, JustPLA, bq, Sainsmart — non-standard; check before buying |
-| 250 g / mini spools | 130–150 mm | 38–63 mm | All need AMS adapter; OD too small for any AMS system |
+| 250 g / mini spools | 130–150 mm | 38–63 mm | OD too small for Bambu AMS, QIDI BOX, Creality CFS and Anycubic ACE without an adapter; no OD limit found for Elegoo CANVAS or Snapmaker U1 |
 | Proprietary spools | 165–203 mm | 25–54 mm | Robox (25mm ID!), XYZ Da Vinci/Junior — not interchangeable |
 | 2–3 kg large spools | 250–300 mm | 50–55 mm | Exceed all AMS limits; external roller holder required |
 | 4.5–8.5 kg XL spools | 350–355 mm | 36–52 mm | Spectrum, Filamentive — industrial use; hub narrows to 36mm |
