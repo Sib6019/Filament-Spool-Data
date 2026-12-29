@@ -18,8 +18,15 @@ Who makes 3D printer filament, where they are, and what size their spools are.
 |---|---|---|---|---|
 | Bambu Lab AMS | 197–202 | 50–68 | No official ID limit; 53–58mm works best | Adapter ring recommended |
 | Bambu Lab AMS Lite | 197–202 | 40–68 | ID 53–58mm required (narrower range) | Adapter ring recommended |
+| Bambu Lab AMS 2 Pro | 197–202 | 50–68 | No published limit found; sizes from store listings | Adapter ring recommended |
+| Bambu Lab AMS HT | 197–202 | 50–68 | No published limit found; sizes from store listings | Adapter ring recommended |
 | QIDI BOX | 195–202 | 50–72 | &#126;52–55mm est.; 195mm needs adapter | Not supported |
-| Creality CFS (K1/K2) | &#126;200 | 50–68 | &#126;52–55mm | Adapter recommended |
+| Creality CFS (K1/K2) | 197–202 | 42–68 | &#126;52–55mm | Adapter recommended |
+| Creality CFS 2 | 197–202 | 50–68 | No published limit found | Not supported |
+| Creality CFS Lite | 195–202 | 42–68 | No published limit found | Works with Creality and other brands' paper spools |
+| Anycubic ACE Pro / ACE 2 Pro | 195–200 | 60–68 | No published limit found; sizes from store and manual copies | Not advised |
+| Elegoo CANVAS | No published limit found | 40–70 | 53–58mm; confirmed for the first Centauri Carbon only | Not stated |
+| Snapmaker U1 | No published limit found | Up to 70 | 52–60mm; spools up to 1 kg | Not stated |
 
 | Category | OD | ID | Notes |
 |---|---|---|---|
